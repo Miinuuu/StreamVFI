@@ -1,0 +1,96 @@
+{
+  "bbb_uhd4k_1024x544_clfc": {
+    "hw_vs_pt_rtl_clfcin_clfcout": {
+      "psnr_db": 66.1585,
+      "mse": 0.015748,
+      "exact_pct": 98.9442,
+      "le1_pct": 99.9209,
+      "le2_pct": 99.976,
+      "max_diff_lsb": 17,
+      "mean_diff_lsb": 0.01176
+    },
+    "hw_vs_pt_fmr_clfcin_clfcout": {
+      "psnr_db": 49.3881,
+      "mse": 0.748633,
+      "exact_pct": 87.1017,
+      "le1_pct": 98.3895,
+      "le2_pct": 99.2035,
+      "max_diff_lsb": 88,
+      "mean_diff_lsb": 0.17929
+    },
+    "hw_vs_pt_nofmr_clfcin_clfcout": {
+      "psnr_db": 63.8321,
+      "mse": 0.026907,
+      "exact_pct": 97.8845,
+      "le1_pct": 99.904,
+      "le2_pct": 99.975,
+      "max_diff_lsb": 17,
+      "mean_diff_lsb": 0.02253
+    }
+  },
+  "test03_uhd4k_1024x544_clfc": {
+    "hw_vs_pt_fmr": {
+      "psnr_db": 33.207,
+      "mse": 31.072671,
+      "exact_pct": 30.961,
+      "le1_pct": 61.2887,
+      "le2_pct": 76.5776,
+      "max_diff_lsb": 218,
+      "mean_diff_lsb": 2.19496
+    },
+    "hw_vs_pt_nofmr": {
+      "psnr_db": 40.191,
+      "mse": 6.222787,
+      "exact_pct": 76.053,
+      "le1_pct": 91.1471,
+      "le2_pct": 95.2741,
+      "max_diff_lsb": 218,
+      "mean_diff_lsb": 0.55923
+    },
+    "hw_vs_gt": {
+      "psnr_db": 23.3186,
+      "mse": 302.842525,
+      "exact_pct": 14.225,
+      "le1_pct": 28.7954,
+      "le2_pct": 41.0594,
+      "max_diff_lsb": 230,
+      "mean_diff_lsb": 7.95075
+    },
+    "pt_fmr_vs_gt": {
+      "psnr_db": 23.3215,
+      "mse": 302.642621,
+      "exact_pct": 14.2183,
+      "le1_pct": 28.7303,
+      "le2_pct": 40.9499,
+      "max_diff_lsb": 224,
+      "mean_diff_lsb": 7.97412
+    },
+    "pt_nofmr_vs_gt": {
+      "psnr_db": 23.3254,
+      "mse": 302.374056,
+      "exact_pct": 14.2202,
+      "le1_pct": 28.8075,
+      "le2_pct": 41.0654,
+      "max_diff_lsb": 231,
+      "mean_diff_lsb": 7.94726
+    },
+    "hw_vs_pt_rtl_clfcin_clfcout": {
+      "psnr_db": 58.2661,
+      "mse": 0.096932,
+      "exact_pct": 95.2575,
+      "le1_pct": 99.549,
+      "le2_pct": 99.7933,
+      "max_diff_lsb": 21,
+      "mean_diff_lsb": 0.0564
+    },
+    "pt_rtl_clfcin_clfcout_vs_gt": {
+      "psnr_db": 23.3204,
+      "mse": 302.721444,
+      "exact_pct": 14.2231,
+      "le1_pct": 28.7936,
+      "le2_pct": 41.0579,
+      "max_diff_lsb": 230,
+      "mean_diff_lsb": 7.94956
+    }
+  }
+}

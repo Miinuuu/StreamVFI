@@ -1,0 +1,29 @@
+{
+  "clock_hz": 300000000,
+  "isolated_row_release_at_in_ppc4": {
+    "UHD4K": {
+      "bulk_ppc2_f1_cyc": 7641392,
+      "bulk_ppc2_fps": 39.26,
+      "bulk_ppc4_f1_cyc": 6085678,
+      "bulk_ppc4_fps": 49.3,
+      "row_ppc4_f1_cyc": 4663006,
+      "row_ppc4_fps": 64.34,
+      "in_ppc_2to4_alone_pct": -20.36,
+      "row_release_alone_at_ppc4_pct": -23.38,
+      "combined_pct": -38.98,
+      "xor": "0x228f3b1b"
+    },
+    "DCI4K": {
+      "bulk_ppc2_f1_cyc": 8183544,
+      "bulk_ppc2_fps": 36.66,
+      "bulk_ppc4_f1_cyc": 6468249,
+      "bulk_ppc4_fps": 46.38,
+      "row_ppc4_f1_cyc": 4944856,
+      "row_ppc4_fps": 60.67,
+      "in_ppc_2to4_alone_pct": -20.96,
+      "row_release_alone_at_ppc4_pct": -23.55,
+      "combined_pct": -39.58,
+      "xor": "0x7778d99d"
+    }
+  }
+}

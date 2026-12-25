@@ -1,0 +1,147 @@
+{
+  "BBB": {
+    "144k": {
+      "ss_cyc": 8451455,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 6904996,
+      "s3_alone_fps": 43.447,
+      "misses": 2172784,
+      "amp": 1.048,
+      "m2_rd_mb": 34.76
+    },
+    "288k": {
+      "ss_cyc": 8451455,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 6904986,
+      "s3_alone_fps": 43.447,
+      "misses": 2087596,
+      "amp": 1.007,
+      "m2_rd_mb": 33.4
+    },
+    "72k": {
+      "ss_cyc": 8451455,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 6909463,
+      "s3_alone_fps": 43.419,
+      "misses": 3621220,
+      "amp": 1.746,
+      "m2_rd_mb": 57.94
+    }
+  },
+  "RitualDance01": {
+    "144k": {
+      "ss_cyc": 8451353,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 7106657,
+      "s3_alone_fps": 42.214,
+      "misses": 4637744,
+      "amp": 2.237,
+      "m2_rd_mb": 74.2
+    },
+    "288k": {
+      "ss_cyc": 8451353,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 7881533,
+      "s3_alone_fps": 38.064,
+      "misses": 2875420,
+      "amp": 1.387,
+      "m2_rd_mb": 46.01
+    },
+    "72k": {
+      "ss_cyc": 8451441,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 7840903,
+      "s3_alone_fps": 38.261,
+      "misses": 6852596,
+      "amp": 3.305,
+      "m2_rd_mb": 109.64
+    }
+  },
+  "RitualDance12": {
+    "144k": {
+      "ss_cyc": 12490971,
+      "ss_fps": 24.017,
+      "s3_alone_cyc": 12485446,
+      "s3_alone_fps": 24.028,
+      "misses": 9235360,
+      "amp": 4.454,
+      "m2_rd_mb": 147.77
+    },
+    "288k": {
+      "ss_cyc": 17005970,
+      "ss_fps": 17.641,
+      "s3_alone_cyc": 17000445,
+      "s3_alone_fps": 17.647,
+      "misses": 5824700,
+      "amp": 2.809,
+      "m2_rd_mb": 93.2
+    },
+    "72k": {
+      "ss_cyc": 12065556,
+      "ss_fps": 24.864,
+      "s3_alone_cyc": 12060031,
+      "s3_alone_fps": 24.876,
+      "misses": 11510120,
+      "amp": 5.551,
+      "m2_rd_mb": 184.16
+    }
+  },
+  "TEST03": {
+    "144k": {
+      "ss_cyc": 8451385,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 7128451,
+      "s3_alone_fps": 42.085,
+      "misses": 5230120,
+      "amp": 2.522,
+      "m2_rd_mb": 83.68
+    },
+    "288k": {
+      "ss_cyc": 8452117,
+      "ss_fps": 35.494,
+      "s3_alone_cyc": 6917378,
+      "s3_alone_fps": 43.369,
+      "misses": 2820468,
+      "amp": 1.36,
+      "m2_rd_mb": 45.13
+    },
+    "72k": {
+      "ss_cyc": 8621327,
+      "ss_fps": 34.797,
+      "s3_alone_cyc": 8615802,
+      "s3_alone_fps": 34.82,
+      "misses": 7708748,
+      "amp": 3.718,
+      "m2_rd_mb": 123.34
+    }
+  },
+  "TEST12": {
+    "144k": {
+      "ss_cyc": 8451383,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 7091829,
+      "s3_alone_fps": 42.302,
+      "misses": 5083480,
+      "amp": 2.452,
+      "m2_rd_mb": 81.34
+    },
+    "288k": {
+      "ss_cyc": 8451437,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 6917138,
+      "s3_alone_fps": 43.371,
+      "misses": 2781148,
+      "amp": 1.341,
+      "m2_rd_mb": 44.5
+    },
+    "72k": {
+      "ss_cyc": 8451445,
+      "ss_fps": 35.497,
+      "s3_alone_cyc": 8186572,
+      "s3_alone_fps": 36.645,
+      "misses": 7458804,
+      "amp": 3.597,
+      "m2_rd_mb": 119.34
+    }
+  }
+}

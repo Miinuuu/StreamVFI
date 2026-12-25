@@ -1,0 +1,33 @@
+{
+  "format": "streamvfi-u200-hw-emu-v1",
+  "file": "StreamVFI.xclbin",
+  "bytes": 12646245,
+  "support_files": [
+    "emconfig.json",
+    "xrt.ini"
+  ],
+  "target": "hw_emu",
+  "kernel": "StreamVFI",
+  "instance": "StreamVFI_1",
+  "toolchain": "Vitis / Vivado 2024.2",
+  "platform": "xilinx_u200_gen3x16_xdma_2_202110_1",
+  "kernel_clock_mhz": 300,
+  "warp_cache_kib": 144,
+  "warp_cache_policy": "2-way LRU",
+  "validation": {
+    "result": "PASS",
+    "scope": "Relocated bench_u200 --selftest (32x16 Raw F0/F1/F2 + CLFC-8x1 F3) against golden reference",
+    "checked_out1": 512,
+    "checked_out2": 16,
+    "checked_clfc_packets": 64,
+    "mismatches": 0,
+    "clfc_pkt_mismatches": 0,
+    "max_lsb_diff": 0,
+    "cfg_cycles": 851,
+    "f0_warm_cycles": 2748,
+    "f1_cycles": 96080,
+    "f2_cycles": 96080,
+    "f3_clfc_cycles": 96085
+  },
+  "packaging": "Compiled simulator runtime; 140 intermediate source/object/log files removed"
+}

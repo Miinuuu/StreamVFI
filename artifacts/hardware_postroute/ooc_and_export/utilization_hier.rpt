@@ -1,0 +1,198 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sun Dec 20 05:07:29 2026
+| Host         : <host> running 64-bit Ubuntu 24.04.5 LTS
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file hw/build/reports/utilization_hier.rpt
+| Design       : FIACCEL_V2
+| Device       : xcu200-fsgd2104-2-e
+| Speed File   : -2
+| Design State : Optimized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------------------------------+----------------------------------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+|                     Instance                     |                 Module                 | Total LUTs | Logic LUTs | LUTRAMs | SRLs |   FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++--------------------------------------------------+----------------------------------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+| FIACCEL_V2                                       |                                  (top) |     275238 |     231115 |   40410 | 3713 | 279562 |    315 |     68 |   16 |       1465 |
+|   (FIACCEL_V2)                                   |                                  (top) |          1 |          1 |       0 |    0 |     38 |      0 |      0 |    0 |          0 |
+|   u_control_s_axi                                |                          control_s_axi |        619 |        619 |       0 |    0 |    539 |      0 |      0 |    0 |          0 |
+|   u_v2_top                                       |                                 v2_top |     274618 |     230495 |   40410 | 3713 | 278985 |    315 |     68 |   16 |       1465 |
+|     (u_v2_top)                                   |                                 v2_top |        252 |        224 |      28 |    0 |     19 |      0 |      0 |    0 |          0 |
+|     u_engine                                     |                              v2_engine |     269577 |     225846 |   40018 | 3713 | 269798 |    309 |     68 |   16 |       1465 |
+|       (u_engine)                                 |                              v2_engine |        850 |        850 |       0 |    0 |   1368 |      0 |      0 |    0 |          1 |
+|       u_cfg_slr1_to_slr0                         |                        v2_slr_bus_pipe |          0 |          0 |       0 |    0 |    223 |      0 |      0 |    0 |          0 |
+|       u_cfg_slr1_to_slr2                         |                     v2_slr_bus_pipe__1 |          0 |          0 |       0 |    0 |    187 |      0 |      0 |    0 |          0 |
+|       u_dim_slr1_to_slr2                         |        v2_slr_bus_pipe__parameterized0 |          0 |          0 |       0 |    0 |     64 |      0 |      0 |    0 |          0 |
+|       u_err_slr2_to_slr1                         |        v2_slr_bus_pipe__parameterized2 |          0 |          0 |       0 |    0 |      4 |      0 |      0 |    0 |          0 |
+|       u_flow_upscale_slr0                        |                     x2_flow_upscale_4k |      14006 |       7571 |    6226 |  209 |  12418 |      0 |      2 |    0 |         54 |
+|         (u_flow_upscale_slr0)                    |                     x2_flow_upscale_4k |      11270 |       4949 |    6130 |  191 |  10326 |      0 |      0 |    0 |         48 |
+|         gen_ppc_lane[0].u_xda_sigmoid            |       v2_xda_lane_unit__parameterized1 |       1368 |       1311 |      48 |    9 |   1055 |      0 |      1 |    0 |          3 |
+|         gen_ppc_lane[1].u_xda_sigmoid            |    v2_xda_lane_unit__parameterized1__1 |       1368 |       1311 |      48 |    9 |   1037 |      0 |      1 |    0 |          3 |
+|       u_out_pack_slr0                            |                       x2_out_pack_slr0 |      11100 |      10770 |      76 |  254 |   6595 |      0 |      0 |    0 |          0 |
+|         (u_out_pack_slr0)                        |                       x2_out_pack_slr0 |        203 |        127 |      76 |    0 |    588 |      0 |      0 |    0 |          0 |
+|         u_enc                                    |                        x2_clfc_enc_8x1 |      10897 |      10643 |       0 |  254 |   6007 |      0 |      0 |    0 |          0 |
+|       u_param_slr1_to_slr0                       |        v2_slr_bus_pipe__parameterized1 |          0 |          0 |       0 |    0 |   1351 |      0 |      0 |    0 |          0 |
+|       u_rst_slr0                                 |            v2_rst_sync__parameterized0 |          0 |          0 |       0 |    0 |      7 |      0 |      0 |    0 |          0 |
+|       u_rst_slr1                                 |         v2_rst_sync__parameterized0__1 |          0 |          0 |       0 |    0 |      7 |      0 |      0 |    0 |          0 |
+|       u_rst_slr2                                 |            v2_rst_sync__parameterized1 |          0 |          0 |       0 |    0 |      5 |      0 |      0 |    0 |          0 |
+|       u_s2_tile_dma                              |                         v2_s2_tile_dma |       4835 |       4271 |     564 |    0 |   6593 |     14 |      0 |    0 |          0 |
+|         (u_s2_tile_dma)                          |                         v2_s2_tile_dma |       4039 |       4015 |      24 |    0 |   3451 |      0 |      0 |    0 |          0 |
+|         u_cfg_wfifo                              |    v2_bram_stream_fifo__parameterized1 |        118 |         34 |      84 |    0 |    488 |      2 |      0 |    0 |          0 |
+|         u_em16_rfifo                             | v2_bram_stream_fifo__parameterized0__5 |        113 |         37 |      76 |    0 |    445 |      2 |      0 |    0 |          0 |
+|         u_em8_rfifo                              | v2_bram_stream_fifo__parameterized0__4 |        113 |         37 |      76 |    0 |    445 |      2 |      0 |    0 |          0 |
+|         u_ing_wfifo                              | v2_bram_stream_fifo__parameterized0__1 |        113 |         37 |      76 |    0 |    429 |      2 |      0 |    0 |          0 |
+|         u_tl_rfifo                               |    v2_bram_stream_fifo__parameterized0 |        113 |         37 |      76 |    0 |    445 |      2 |      0 |    0 |          0 |
+|         u_ts_wfifo                               | v2_bram_stream_fifo__parameterized0__2 |        113 |         37 |      76 |    0 |    445 |      2 |      0 |    0 |          0 |
+|         u_wld_rfifo                              | v2_bram_stream_fifo__parameterized0__3 |        113 |         37 |      76 |    0 |    445 |      2 |      0 |    0 |          0 |
+|       u_slr0_to_slr1_cache_req                   |     v2_slr_credit_pipe__parameterized3 |         73 |         33 |      40 |    0 |    385 |      0 |      0 |    0 |          0 |
+|       u_slr0_to_slr1_out_rgb                     |     v2_slr_credit_pipe__parameterized4 |        109 |         33 |      76 |    0 |    705 |      0 |      0 |    0 |          0 |
+|       u_slr0_to_slr1_pyr_req                     |     v2_slr_credit_pipe__parameterized1 |        210 |         26 |     184 |    0 |   1693 |      0 |      0 |    0 |          0 |
+|       u_slr1_to_slr0_cache_rsp                   |  v2_slr_credit_pipe__parameterized4__1 |        109 |         33 |      76 |    0 |    705 |      0 |      0 |    0 |          0 |
+|       u_slr1_to_slr0_f16                         |                  v2_slr_credit_pipe__4 |        109 |         33 |      76 |    0 |    709 |      0 |      0 |    0 |          0 |
+|       u_slr1_to_slr0_f8                          |                     v2_slr_credit_pipe |        109 |         33 |      76 |    0 |    709 |      0 |      0 |    0 |          0 |
+|       u_slr1_to_slr0_lr_rgb                      |     v2_slr_credit_pipe__parameterized0 |         49 |         33 |      16 |    0 |    171 |      0 |      0 |    0 |          0 |
+|       u_slr1_to_slr0_pyr_rsp                     |     v2_slr_credit_pipe__parameterized2 |        172 |         24 |     148 |    0 |   1360 |      0 |      0 |    0 |          0 |
+|       u_slr1_to_slr2_tload                       |                  v2_slr_credit_pipe__1 |        109 |         33 |      76 |    0 |    710 |      0 |      0 |    0 |          0 |
+|       u_slr1_to_slr2_wload                       |                  v2_slr_credit_pipe__2 |        109 |         33 |      76 |    0 |    710 |      0 |      0 |    0 |          0 |
+|       u_slr2_to_slr1_tstore                      |                  v2_slr_credit_pipe__3 |        109 |         33 |      76 |    0 |    709 |      0 |      0 |    0 |          0 |
+|       u_stage1_slr1                              |                      v2_encoder_stage1 |      17894 |      13148 |    4654 |   92 |  27275 |     38 |      0 |    0 |        108 |
+|         (u_stage1_slr1)                          |                      v2_encoder_stage1 |         39 |         39 |       0 |    0 |    671 |      0 |      0 |    0 |          0 |
+|         u_downscale                              |                  v2_downscale_2k_to_1k |       1101 |       1078 |      16 |    7 |    789 |     12 |      0 |    0 |         12 |
+|         u_enc0                                   |                                fi_conv |       1611 |       1376 |     208 |   27 |   3180 |      4 |      0 |    0 |         11 |
+|         u_enc1                                   |                fi_conv__parameterized0 |       3781 |       2922 |     832 |   27 |   6114 |      8 |      0 |    0 |         26 |
+|         u_enc2                                   |                fi_conv__parameterized1 |       7886 |       4723 |    3136 |   27 |  11743 |     12 |      0 |    0 |         50 |
+|         u_enc_norm                               |                             fi_rmsnorm |       2492 |       2408 |      80 |    4 |   1481 |      0 |      0 |    0 |          8 |
+|         u_fmr64                                  |                            v2_fmr_64ch |        864 |        558 |     306 |    0 |   2830 |      0 |      0 |    0 |          1 |
+|         u_fmr_out_fifo                           |                    v2_bram_stream_fifo |        120 |         44 |      76 |    0 |    458 |      2 |      0 |    0 |          0 |
+|         u_slr1_enc_rst                           |            v2_rst_sync__parameterized2 |          0 |          0 |       0 |    0 |      9 |      0 |      0 |    0 |          0 |
+|       u_stage2_slr2                              |                          v2_xfm_stage2 |     149629 |     140762 |    7024 | 1843 | 129807 |    169 |     23 |   16 |        755 |
+|         (u_stage2_slr2)                          |                          v2_xfm_stage2 |      13743 |      13473 |      96 |  174 |  19028 |      0 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_fc2_f0            |          v2_s2_sdp_ram__parameterized3 |          0 |          0 |       0 |    0 |    277 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_fc2_f1            |       v2_s2_sdp_ram__parameterized3__1 |          0 |          0 |       0 |    0 |    277 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_kbuf_f0           |      v2_s2_sdp_ram__parameterized0__14 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_kbuf_f1           |      v2_s2_sdp_ram__parameterized0__13 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_logits            |       v2_s2_sdp_ram__parameterized1__1 |          0 |          0 |       0 |    0 |    529 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_prob              |       v2_s2_sdp_ram__parameterized2__1 |          0 |          0 |       0 |    0 |    257 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_qbuf_f0           |          v2_s2_sdp_ram__parameterized0 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_qbuf_f1           |      v2_s2_sdp_ram__parameterized0__15 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_xnpv_f0           |                       v2_s2_sdp_ram__1 |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[0].u_xnpv_f1           |                       v2_s2_sdp_ram__2 |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_fc2_f0            |       v2_s2_sdp_ram__parameterized3__7 |          0 |          0 |       0 |    0 |    277 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_fc2_f1            |       v2_s2_sdp_ram__parameterized3__2 |          0 |          0 |       0 |    0 |    277 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_kbuf_f0           |      v2_s2_sdp_ram__parameterized0__10 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_kbuf_f1           |       v2_s2_sdp_ram__parameterized0__9 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_logits            |       v2_s2_sdp_ram__parameterized1__2 |          0 |          0 |       0 |    0 |    529 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_prob              |       v2_s2_sdp_ram__parameterized2__2 |          0 |          0 |       0 |    0 |    257 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_qbuf_f0           |      v2_s2_sdp_ram__parameterized0__12 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_qbuf_f1           |      v2_s2_sdp_ram__parameterized0__11 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_xnpv_f0           |                       v2_s2_sdp_ram__3 |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[1].u_xnpv_f1           |                       v2_s2_sdp_ram__4 |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_fc2_f0            |       v2_s2_sdp_ram__parameterized3__6 |          0 |          0 |       0 |    0 |    277 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_fc2_f1            |       v2_s2_sdp_ram__parameterized3__3 |          0 |          0 |       0 |    0 |    277 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_kbuf_f0           |       v2_s2_sdp_ram__parameterized0__6 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_kbuf_f1           |       v2_s2_sdp_ram__parameterized0__5 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_logits            |          v2_s2_sdp_ram__parameterized1 |          0 |          0 |       0 |    0 |    529 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_prob              |       v2_s2_sdp_ram__parameterized2__3 |          0 |          0 |       0 |    0 |    257 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_qbuf_f0           |       v2_s2_sdp_ram__parameterized0__8 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_qbuf_f1           |       v2_s2_sdp_ram__parameterized0__7 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_xnpv_f0           |                       v2_s2_sdp_ram__5 |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[2].u_xnpv_f1           |                       v2_s2_sdp_ram__6 |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_fc2_f0            |       v2_s2_sdp_ram__parameterized3__5 |          0 |          0 |       0 |    0 |    277 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_fc2_f1            |       v2_s2_sdp_ram__parameterized3__4 |          0 |          0 |       0 |    0 |    277 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_kbuf_f0           |       v2_s2_sdp_ram__parameterized0__2 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_kbuf_f1           |       v2_s2_sdp_ram__parameterized0__1 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_logits            |       v2_s2_sdp_ram__parameterized1__3 |          0 |          0 |       0 |    0 |    529 |      4 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_prob              |       v2_s2_sdp_ram__parameterized2__4 |          0 |          0 |       0 |    0 |    257 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_qbuf_f0           |       v2_s2_sdp_ram__parameterized0__4 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_qbuf_f1           |       v2_s2_sdp_ram__parameterized0__3 |          0 |          0 |       0 |    0 |    271 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_xnpv_f0           |                       v2_s2_sdp_ram__7 |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|         gen_4bank_scratch[3].u_xnpv_f1           |                       v2_s2_sdp_ram__8 |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|         gen_dw_tile[0].u_dw_tile_f0              |          v2_s2_sdp_ram__parameterized2 |          0 |          0 |       0 |    0 |    273 |      2 |      0 |    0 |          0 |
+|         gen_dw_tile[0].u_dw_tile_f1              |       v2_s2_sdp_ram__parameterized2__9 |          0 |          0 |       0 |    0 |    273 |      2 |      0 |    0 |          0 |
+|         gen_dw_tile[1].u_dw_tile_f0              |       v2_s2_sdp_ram__parameterized2__8 |          0 |          0 |       0 |    0 |    273 |      2 |      0 |    0 |          0 |
+|         gen_dw_tile[1].u_dw_tile_f1              |       v2_s2_sdp_ram__parameterized2__7 |          0 |          0 |       0 |    0 |    273 |      2 |      0 |    0 |          0 |
+|         gen_dw_tile[2].u_dw_tile_f0              |       v2_s2_sdp_ram__parameterized2__6 |          0 |          0 |       0 |    0 |    273 |      2 |      0 |    0 |          0 |
+|         gen_dw_tile[2].u_dw_tile_f1              |       v2_s2_sdp_ram__parameterized2__5 |          0 |          0 |       0 |    0 |    273 |      2 |      0 |    0 |          0 |
+|         gen_qkt_head[0].u_qkt                    |                  v2_xfm_qkt_scale16__1 |       3728 |       3728 |       0 |    0 |   1237 |      0 |      0 |    0 |          0 |
+|         gen_qkt_head[1].u_qkt                    |                  v2_xfm_qkt_scale16__2 |       3728 |       3728 |       0 |    0 |   1237 |      0 |      0 |    0 |          0 |
+|         gen_qkt_head[2].u_qkt                    |                  v2_xfm_qkt_scale16__3 |       3728 |       3728 |       0 |    0 |   1237 |      0 |      0 |    0 |          0 |
+|         gen_qkt_head[3].u_qkt                    |                     v2_xfm_qkt_scale16 |       3728 |       3728 |       0 |    0 |   1237 |      0 |      0 |    0 |          0 |
+|         u_dw_wt_mem                              |          v2_s2_sdp_ram__parameterized6 |          0 |          0 |       0 |    0 |    533 |      7 |      1 |    0 |          0 |
+|         u_dwc                                    |                    v2_dwconv3x3_16lane |      10491 |       9979 |       0 |  512 |   6504 |      0 |      0 |    0 |          0 |
+|         u_param_mem                              |          v2_s2_sdp_ram__parameterized5 |          0 |          0 |       0 |    0 |    533 |      7 |      1 |    0 |          0 |
+|         u_postproc                               |                     v2_fp32_postproc16 |      23855 |      23328 |       0 |  527 |  12622 |      0 |      0 |    0 |         48 |
+|         u_psum_tile                              |          v2_s2_sdp_ram__parameterized9 |          0 |          0 |       0 |    0 |   1041 |      7 |      1 |    0 |          0 |
+|         u_sfu                                    |                          v2_sfu_pipe16 |      69423 |      66748 |    2064 |  611 |  40130 |     14 |     19 |    0 |        195 |
+|         u_swin_addr                              |                    v2_swin_window_addr |        384 |        384 |       0 |    0 |      0 |      0 |      0 |    0 |          0 |
+|         u_tile_buf0                              |          v2_s2_sdp_ram__parameterized7 |          0 |          0 |       0 |    0 |    535 |      0 |      0 |    4 |          0 |
+|         u_tile_buf1                              |       v2_s2_sdp_ram__parameterized7__1 |          0 |          0 |       0 |    0 |    535 |      0 |      0 |    4 |          0 |
+|         u_tile_out0_f0                           |          v2_s2_sdp_ram__parameterized8 |          0 |          0 |       0 |    0 |    279 |      0 |      0 |    2 |          0 |
+|         u_tile_out0_f1                           |       v2_s2_sdp_ram__parameterized8__3 |          0 |          0 |       0 |    0 |    279 |      0 |      0 |    2 |          0 |
+|         u_tile_out1_f0                           |       v2_s2_sdp_ram__parameterized8__2 |          0 |          0 |       0 |    0 |    279 |      0 |      0 |    2 |          0 |
+|         u_tile_out1_f1                           |       v2_s2_sdp_ram__parameterized8__1 |          0 |          0 |       0 |    0 |    279 |      0 |      0 |    2 |          0 |
+|         u_tpu                                    |                  v2_dual_tpu_pm16_tc64 |      16821 |      11938 |    4864 |   19 |  27153 |      0 |      0 |    0 |        512 |
+|         u_tpu_wt_buf                             |          v2_s2_sdp_ram__parameterized4 |          0 |          0 |       0 |    0 |   1045 |     14 |      1 |    0 |          0 |
+|         u_vbuf_f0                                |                          v2_s2_sdp_ram |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|         u_vbuf_f1                                |                       v2_s2_sdp_ram__9 |          0 |          0 |       0 |    0 |    275 |      2 |      0 |    0 |          0 |
+|       u_stage3_slr0                              |                      v2_decoder_stage3 |      52508 |      32766 |   19524 |  218 |  60613 |     84 |     11 |    0 |        479 |
+|         (u_stage3_slr0)                          |                      v2_decoder_stage3 |        465 |        425 |       0 |   40 |   7258 |      0 |      0 |    0 |          0 |
+|         u_coarse_conv0                           |                fi_conv__parameterized2 |       8019 |       3446 |    4544 |   29 |   7056 |      0 |      0 |    0 |         29 |
+|         u_coarse_conv1                           |                fi_conv__parameterized3 |      10452 |       5687 |    4736 |   29 |   6381 |     20 |      4 |    0 |         74 |
+|         u_coarse_head                            |                      x2_pointwise_head |       1416 |       1215 |     200 |    1 |   1333 |      0 |      0 |    0 |         20 |
+|         u_cq_fifo                                |    v2_bram_stream_fifo__parameterized4 |         92 |         44 |      48 |    0 |    311 |      1 |      1 |    0 |          0 |
+|         u_join_fifo                              |    v2_bram_stream_fifo__parameterized5 |         87 |         43 |      44 |    0 |    287 |      1 |      0 |    0 |          0 |
+|         u_lr_pyramid                             |                     x2_lr_luma_pyramid |       4713 |       3981 |     704 |   28 |   4648 |     16 |      1 |    0 |          8 |
+|         u_ps16_to_4                              |                      v2_pixel_shuffle4 |       1130 |       1053 |      76 |    1 |   2543 |      4 |      0 |    0 |          0 |
+|         u_ps8_to_2                               |      v2_pixel_shuffle4__parameterized0 |        608 |        567 |      40 |    1 |   1330 |      4 |      0 |    0 |          0 |
+|         u_refine_conv0                           |                fi_conv__parameterized4 |       6434 |       4517 |    1888 |   29 |   7661 |      8 |      0 |    0 |        106 |
+|         u_refine_conv1                           |                fi_conv__parameterized5 |      11404 |       7537 |    3840 |   27 |  14058 |     20 |      4 |    0 |        222 |
+|         u_refine_head                            |                   x2_pointwise_head__1 |       1416 |       1215 |     200 |    1 |   1333 |      0 |      0 |    0 |         20 |
+|         u_s16_fifo                               |    v2_bram_stream_fifo__parameterized2 |        120 |         44 |      76 |    0 |    455 |      2 |      0 |    0 |          0 |
+|         u_s8_fifo                                |    v2_bram_stream_fifo__parameterized3 |        121 |         45 |      76 |    0 |    460 |      4 |      0 |    0 |          0 |
+|         u_skip_fifo                              |    v2_bram_stream_fifo__parameterized6 |         97 |         49 |      48 |    0 |    321 |      4 |      1 |    0 |          0 |
+|         u_slr0_dec_rst                           |            v2_rst_sync__parameterized3 |          0 |          0 |       0 |    0 |     17 |      0 |      0 |    0 |          0 |
+|         u_upscale_2x                             |                    v2_upscale_2x_flow5 |       5934 |       2898 |    3004 |   32 |   5161 |      0 |      0 |    0 |          0 |
+|       u_stat_slr0_to_slr1                        |        v2_slr_bus_pipe__parameterized3 |          0 |          0 |       0 |    0 |    267 |      0 |      0 |    0 |          0 |
+|       u_synth_slr0                               |                            x2_synth_4k |      17488 |      15361 |    1030 | 1097 |  14448 |      4 |     32 |    0 |         68 |
+|         (u_synth_slr0)                           |                            x2_synth_4k |      11470 |       9411 |     998 | 1061 |  10823 |      4 |      0 |    0 |          8 |
+|         u_blend0                                 |                   v2_blend_pipe_5ch__1 |        765 |        731 |      16 |   18 |    366 |      0 |      0 |    0 |         30 |
+|         u_blend1                                 |                      v2_blend_pipe_5ch |        765 |        731 |      16 |   18 |    367 |      0 |      0 |    0 |         30 |
+|         u_cache_cur                              |          x2_spatial_cache_bank_sdp8__1 |       1667 |       1667 |       0 |    0 |   1176 |      0 |     16 |    0 |          0 |
+|         u_cache_prev                             |             x2_spatial_cache_bank_sdp8 |       1667 |       1667 |       0 |    0 |   1176 |      0 |     16 |    0 |          0 |
+|         u_clfc_dec                               |                     x2_clfc_dec_8x1__1 |       1154 |       1154 |       0 |    0 |    540 |      0 |      0 |    0 |          0 |
+|     u_input_dma                                  |                         x2_clfc_rd_dma |       1709 |       1589 |     120 |    0 |   1250 |      2 |      0 |    0 |          0 |
+|       (u_input_dma)                              |                         x2_clfc_rd_dma |        235 |        123 |     112 |    0 |    406 |      0 |      0 |    0 |          0 |
+|       u_dec                                      |                        x2_clfc_dec_8x1 |       1154 |       1154 |       0 |    0 |    540 |      0 |      0 |    0 |          0 |
+|       u_rd                                       |                              fi_rd_dma |        320 |        312 |       8 |    0 |    304 |      2 |      0 |    0 |          0 |
+|     u_noc_m00                                    |                                 fi_axi |        269 |        269 |       0 |    0 |    931 |      0 |      0 |    0 |          0 |
+|       (u_noc_m00)                                |                                 fi_axi |        264 |        264 |       0 |    0 |    419 |      0 |      0 |    0 |          0 |
+|       response_bytes[0].assembler                |              fi_axi_response_buffer__9 |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       response_bytes[1].assembler                |                 fi_axi_response_buffer |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       scheduler                                  |                       fi_axi_scheduler |          1 |          1 |       0 |    0 |      0 |      0 |      0 |    0 |          0 |
+|     u_noc_m01                                    |                 fi_axi__parameterized0 |       2217 |       2133 |      84 |    0 |   6037 |      0 |      0 |    0 |          0 |
+|       (u_noc_m01)                                |                 fi_axi__parameterized0 |       2012 |       2012 |       0 |    0 |   3532 |      0 |      0 |    0 |          0 |
+|       registered_w_channel.write_output_pipeline |                          fi_slr_credit |        101 |         17 |      84 |    0 |    457 |      0 |      0 |    0 |          0 |
+|       response_bytes[0].assembler                |              fi_axi_response_buffer__8 |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       response_bytes[1].assembler                |              fi_axi_response_buffer__7 |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       response_bytes[2].assembler                |              fi_axi_response_buffer__6 |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       response_bytes[3].assembler                |              fi_axi_response_buffer__5 |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       response_bytes[4].assembler                |              fi_axi_response_buffer__4 |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       response_bytes[5].assembler                |              fi_axi_response_buffer__3 |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       response_bytes[6].assembler                |              fi_axi_response_buffer__2 |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       response_bytes[7].assembler                |              fi_axi_response_buffer__1 |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|       scheduler                                  |       fi_axi_scheduler__parameterized0 |         88 |         88 |       0 |    0 |      0 |      0 |      0 |    0 |          0 |
+|     u_noc_m02                                    |                        v2_cache_rd_axi |        164 |         88 |      76 |    0 |    397 |      2 |      0 |    0 |          0 |
+|     u_output_dma                                 |                         x2_clfc_wr_dma |        430 |        346 |      84 |    0 |    544 |      2 |      0 |    0 |          0 |
+|     u_top_rst_tree                               |                            v2_rst_sync |          0 |          0 |       0 |    0 |      9 |      0 |      0 |    0 |          0 |
++--------------------------------------------------+----------------------------------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+
+

@@ -1,0 +1,84 @@
+{
+ "note": "Board (Alveo U200, 2-way LRU, CLFC-8x1, 1024x544 grid). 72k & 144k at 300.0 MHz; 288k preliminary 290.7 MHz (to be updated after 300.0 MHz closure).",
+ "capacity": {
+  "BBB": {
+   "72k": {
+    "step_cycles": 8479022,
+    "refill_lines": 4025092,
+    "amp": 1.941
+   },
+   "144k": {
+    "step_cycles": 8460098,
+    "refill_lines": 2225204,
+    "amp": 1.073
+   },
+   "288k": {
+    "step_cycles": 8457442,
+    "refill_lines": 2078880,
+    "amp": 1.003
+   }
+  },
+  "TEST03": {
+   "72k": {
+    "step_cycles": 9888167,
+    "refill_lines": 7785296,
+    "amp": 3.754
+   },
+   "144k": {
+    "step_cycles": 8473243,
+    "refill_lines": 5440952,
+    "amp": 2.624
+   },
+   "288k": {
+    "step_cycles": 8460007,
+    "refill_lines": 2951384,
+    "amp": 1.423
+   }
+  },
+  "TEST12": {
+   "72k": {
+    "step_cycles": 9530760,
+    "refill_lines": 7544996,
+    "amp": 3.639
+   },
+   "144k": {
+    "step_cycles": 8474077,
+    "refill_lines": 5290096,
+    "amp": 2.551
+   },
+   "288k": {
+    "step_cycles": 8460305,
+    "refill_lines": 2902564,
+    "amp": 1.4
+   }
+  },
+  "RitualDance12": {
+   "72k": {
+    "step_cycles": 15450866,
+    "refill_lines": 11234116,
+    "amp": 5.418
+   },
+   "144k": {
+    "step_cycles": 14466532,
+    "refill_lines": 9069252,
+    "amp": 4.374
+   },
+   "288k": {
+    "step_cycles": 14087592,
+    "refill_lines": 5486292,
+    "amp": 2.646
+   }
+  }
+ },
+ "bbb_stage_cycles_144k": {
+  "note": "S1: first step of a batch. S2: second step, while Stage 1 runs on the next frame. S34: mean of one-frame batch total minus S1 and S2.",
+  "S1": 5749630,
+  "S2": 8452634,
+  "one_frame_total": [
+   21108582,
+   21108622,
+   21108637
+  ],
+  "S34": 6906350
+ }
+}

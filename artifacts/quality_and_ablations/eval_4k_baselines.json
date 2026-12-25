@@ -1,0 +1,948 @@
+{
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+  "torch": "2.13.0+cu130",
+  "note": "StreamVFI HW-Exact and FIACCEL v1 evaluated on exact 1024x544 flow grid at both 3840x2160 and 4096x2160.",
+  "models": {
+    "streamvfi_hw_clfc": {
+      "description": "StreamVFI Deployed HW-Exact CLFC-8x1 (0.665M INT8, 1024x544)",
+      "color_order": "bgr",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 34.0532
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.6866,
+          "TEST02_045_f0465": 41.7019,
+          "TEST03_081_f4833": 23.3069,
+          "TEST04_140_f3889": 25.1886,
+          "TEST05_158_f0321": 28.7422,
+          "TEST06_001_f0273": 36.7734,
+          "TEST07_076_f1889": 34.2178,
+          "TEST08_079_f0321": 33.4392,
+          "TEST09_112_f0177": 32.1436,
+          "TEST10_172_f1905": 32.0125,
+          "TEST11_078_f4977": 24.5969,
+          "TEST12_087_f2721": 20.7282,
+          "TEST13_133_f4593": 29.8459,
+          "TEST14_146_f1761": 22.577,
+          "TEST15_148_f0465": 22.5417
+        },
+        "count": 15,
+        "psnr": 28.4335,
+        "psnr_test03": 23.3069
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 19.0447,
+          "TEST02_045_f0465": 42.1082,
+          "TEST03_081_f4833": 22.9839,
+          "TEST04_140_f3889": 25.2133,
+          "TEST05_158_f0321": 28.7391,
+          "TEST06_001_f0273": 36.9036,
+          "TEST07_076_f1889": 34.4603,
+          "TEST08_079_f0321": 33.7837,
+          "TEST09_112_f0177": 32.2235,
+          "TEST10_172_f1905": 32.263,
+          "TEST11_078_f4977": 24.7343,
+          "TEST12_087_f2721": 20.8054,
+          "TEST13_133_f4593": 29.3671,
+          "TEST14_146_f1761": 22.8269,
+          "TEST15_148_f0465": 21.4773
+        },
+        "count": 15,
+        "psnr": 28.4623,
+        "psnr_test03": 22.9839
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 35.368,
+          "Crosswalk": 36.5759,
+          "DrivingPOV": 32.9939,
+          "FoodMarket": 31.6475,
+          "FoodMarket2": 35.8466,
+          "RitualDance": 28.6696,
+          "SquareAndTimelapse": 36.1646,
+          "Tango": 33.7861
+        },
+        "count": 392,
+        "psnr": 33.8815
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 35.279,
+          "Crosswalk": 36.6583,
+          "DrivingPOV": 32.9159,
+          "FoodMarket": 31.7093,
+          "FoodMarket2": 35.754,
+          "RitualDance": 28.8914,
+          "SquareAndTimelapse": 36.1149,
+          "Tango": 33.7851
+        },
+        "count": 392,
+        "psnr": 33.8885
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 34.0345,
+          "Crosswalk": 35.909,
+          "DrivingPOV": 33.4903,
+          "FoodMarket": 31.9406,
+          "FoodMarket2": 36.5864,
+          "RitualDance": 24.0581,
+          "SquareAndTimelapse": 36.3586,
+          "Tango": 33.8047
+        },
+        "count": 392,
+        "psnr": 33.2728
+      }
+    },
+    "streamvfi_hw_raw": {
+      "description": "StreamVFI Deployed HW-Exact Raw (0.665M INT8, 1024x544)",
+      "color_order": "bgr",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 34.2149
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.656,
+          "TEST02_045_f0465": 41.6405,
+          "TEST03_081_f4833": 23.1484,
+          "TEST04_140_f3889": 25.1526,
+          "TEST05_158_f0321": 28.7162,
+          "TEST06_001_f0273": 36.9321,
+          "TEST07_076_f1889": 34.5287,
+          "TEST08_079_f0321": 33.4687,
+          "TEST09_112_f0177": 32.1845,
+          "TEST10_172_f1905": 32.1111,
+          "TEST11_078_f4977": 24.6359,
+          "TEST12_087_f2721": 20.7124,
+          "TEST13_133_f4593": 29.7252,
+          "TEST14_146_f1761": 22.685,
+          "TEST15_148_f0465": 22.7439
+        },
+        "count": 15,
+        "psnr": 28.4694,
+        "psnr_test03": 23.1484
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.93,
+          "TEST02_045_f0465": 42.1782,
+          "TEST03_081_f4833": 22.886,
+          "TEST04_140_f3889": 25.2632,
+          "TEST05_158_f0321": 28.834,
+          "TEST06_001_f0273": 37.0578,
+          "TEST07_076_f1889": 34.5202,
+          "TEST08_079_f0321": 33.797,
+          "TEST09_112_f0177": 32.3265,
+          "TEST10_172_f1905": 32.2564,
+          "TEST11_078_f4977": 24.6702,
+          "TEST12_087_f2721": 20.8082,
+          "TEST13_133_f4593": 29.9596,
+          "TEST14_146_f1761": 22.7984,
+          "TEST15_148_f0465": 21.5814
+        },
+        "count": 15,
+        "psnr": 28.5245,
+        "psnr_test03": 22.886
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 35.4021,
+          "Crosswalk": 36.5979,
+          "DrivingPOV": 33.0344,
+          "FoodMarket": 31.6565,
+          "FoodMarket2": 35.8832,
+          "RitualDance": 28.6612,
+          "SquareAndTimelapse": 36.2005,
+          "Tango": 33.785
+        },
+        "count": 392,
+        "psnr": 33.9026
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 35.2872,
+          "Crosswalk": 36.6568,
+          "DrivingPOV": 32.9313,
+          "FoodMarket": 31.7114,
+          "FoodMarket2": 35.796,
+          "RitualDance": 28.896,
+          "SquareAndTimelapse": 36.1503,
+          "Tango": 33.7854
+        },
+        "count": 392,
+        "psnr": 33.9018
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 34.0605,
+          "Crosswalk": 35.9161,
+          "DrivingPOV": 33.5168,
+          "FoodMarket": 31.9455,
+          "FoodMarket2": 36.6327,
+          "RitualDance": 24.0647,
+          "SquareAndTimelapse": 36.4016,
+          "Tango": 33.8042
+        },
+        "count": 392,
+        "psnr": 33.2928
+      }
+    },
+    "streamvfi_float": {
+      "description": "StreamVFI Float (0.665M FP32, 1024x544)",
+      "color_order": "bgr",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 34.3983
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.5484,
+          "TEST02_045_f0465": 42.1435,
+          "TEST03_081_f4833": 22.9738,
+          "TEST04_140_f3889": 25.1897,
+          "TEST05_158_f0321": 29.2465,
+          "TEST06_001_f0273": 37.242,
+          "TEST07_076_f1889": 34.2118,
+          "TEST08_079_f0321": 33.3345,
+          "TEST09_112_f0177": 32.5083,
+          "TEST10_172_f1905": 32.0567,
+          "TEST11_078_f4977": 24.9144,
+          "TEST12_087_f2721": 21.0347,
+          "TEST13_133_f4593": 29.227,
+          "TEST14_146_f1761": 22.6875,
+          "TEST15_148_f0465": 22.7592
+        },
+        "count": 15,
+        "psnr": 28.5385,
+        "psnr_test03": 22.9738
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.729,
+          "TEST02_045_f0465": 42.0869,
+          "TEST03_081_f4833": 23.0058,
+          "TEST04_140_f3889": 25.2317,
+          "TEST05_158_f0321": 29.2771,
+          "TEST06_001_f0273": 37.3538,
+          "TEST07_076_f1889": 34.6899,
+          "TEST08_079_f0321": 33.4445,
+          "TEST09_112_f0177": 32.4795,
+          "TEST10_172_f1905": 32.275,
+          "TEST11_078_f4977": 24.9109,
+          "TEST12_087_f2721": 21.0171,
+          "TEST13_133_f4593": 29.7575,
+          "TEST14_146_f1761": 22.7806,
+          "TEST15_148_f0465": 21.9252
+        },
+        "count": 15,
+        "psnr": 28.5976,
+        "psnr_test03": 23.0058
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 35.6344,
+          "Crosswalk": 36.7152,
+          "DrivingPOV": 33.1207,
+          "FoodMarket": 31.7545,
+          "FoodMarket2": 36.2678,
+          "RitualDance": 28.7277,
+          "SquareAndTimelapse": 36.4499,
+          "Tango": 33.8776
+        },
+        "count": 392,
+        "psnr": 34.0685
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 35.5341,
+          "Crosswalk": 36.7464,
+          "DrivingPOV": 32.9567,
+          "FoodMarket": 31.7809,
+          "FoodMarket2": 36.0566,
+          "RitualDance": 28.9167,
+          "SquareAndTimelapse": 36.2929,
+          "Tango": 33.8675
+        },
+        "count": 392,
+        "psnr": 34.019
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 34.1584,
+          "Crosswalk": 35.9678,
+          "DrivingPOV": 33.522,
+          "FoodMarket": 31.9875,
+          "FoodMarket2": 36.8334,
+          "RitualDance": 24.0961,
+          "SquareAndTimelapse": 36.5463,
+          "Tango": 33.8754
+        },
+        "count": 392,
+        "psnr": 33.3734
+      }
+    },
+    "fiaccel_v1": {
+      "description": "FIACCEL (0.20M INT8, 1024x544 flow grid)",
+      "color_order": "rgb",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 32.1664
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 17.2597,
+          "TEST02_045_f0465": 35.1014,
+          "TEST03_081_f4833": 16.8485,
+          "TEST04_140_f3889": 21.493,
+          "TEST05_158_f0321": 25.6654,
+          "TEST06_001_f0273": 36.0021,
+          "TEST07_076_f1889": 31.2615,
+          "TEST08_079_f0321": 26.0323,
+          "TEST09_112_f0177": 29.0854,
+          "TEST10_172_f1905": 28.727,
+          "TEST11_078_f4977": 18.4761,
+          "TEST12_087_f2721": 14.9234,
+          "TEST13_133_f4593": 16.4853,
+          "TEST14_146_f1761": 14.7861,
+          "TEST15_148_f0465": 17.1176
+        },
+        "count": 15,
+        "psnr": 23.2843,
+        "psnr_test03": 16.8485
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 17.2723,
+          "TEST02_045_f0465": 35.3406,
+          "TEST03_081_f4833": 16.9992,
+          "TEST04_140_f3889": 21.7352,
+          "TEST05_158_f0321": 25.7891,
+          "TEST06_001_f0273": 36.2289,
+          "TEST07_076_f1889": 31.5874,
+          "TEST08_079_f0321": 26.4488,
+          "TEST09_112_f0177": 29.3775,
+          "TEST10_172_f1905": 29.2143,
+          "TEST11_078_f4977": 18.6691,
+          "TEST12_087_f2721": 14.9806,
+          "TEST13_133_f4593": 16.6777,
+          "TEST14_146_f1761": 14.7843,
+          "TEST15_148_f0465": 16.879
+        },
+        "count": 15,
+        "psnr": 23.4656,
+        "psnr_test03": 16.9992
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 33.64,
+          "Crosswalk": 33.9807,
+          "DrivingPOV": 32.2474,
+          "FoodMarket": 29.9446,
+          "FoodMarket2": 31.355,
+          "RitualDance": 27.0518,
+          "SquareAndTimelapse": 34.4993,
+          "Tango": 32.2808
+        },
+        "count": 392,
+        "psnr": 31.8749
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 33.5152,
+          "Crosswalk": 34.1931,
+          "DrivingPOV": 32.0838,
+          "FoodMarket": 29.9753,
+          "FoodMarket2": 31.4333,
+          "RitualDance": 27.2838,
+          "SquareAndTimelapse": 34.4043,
+          "Tango": 32.3102
+        },
+        "count": 392,
+        "psnr": 31.8999
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 32.2487,
+          "Crosswalk": 31.9905,
+          "DrivingPOV": 33.1136,
+          "FoodMarket": 29.7316,
+          "FoodMarket2": 30.9429,
+          "RitualDance": 22.5978,
+          "SquareAndTimelapse": 34.7559,
+          "Tango": 31.2652
+        },
+        "count": 392,
+        "psnr": 30.8308
+      }
+    },
+    "ifrnet_025": {
+      "description": "IFRNet (4.96M FP32, scale=0.25)",
+      "color_order": "rgb",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 36.1071
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 19.1109,
+          "TEST02_045_f0465": 41.9523,
+          "TEST03_081_f4833": 20.3791,
+          "TEST04_140_f3889": 24.8426,
+          "TEST05_158_f0321": 30.9266,
+          "TEST06_001_f0273": 38.2345,
+          "TEST07_076_f1889": 37.6067,
+          "TEST08_079_f0321": 34.228,
+          "TEST09_112_f0177": 33.559,
+          "TEST10_172_f1905": 33.7009,
+          "TEST11_078_f4977": 24.7938,
+          "TEST12_087_f2721": 17.2274,
+          "TEST13_133_f4593": 35.3439,
+          "TEST14_146_f1761": 23.8649,
+          "TEST15_148_f0465": 25.6217
+        },
+        "count": 15,
+        "psnr": 29.4262,
+        "psnr_test03": 20.3791
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 19.1881,
+          "TEST02_045_f0465": 42.0311,
+          "TEST03_081_f4833": 20.5273,
+          "TEST04_140_f3889": 24.9739,
+          "TEST05_158_f0321": 30.9967,
+          "TEST06_001_f0273": 38.3359,
+          "TEST07_076_f1889": 37.6905,
+          "TEST08_079_f0321": 34.4376,
+          "TEST09_112_f0177": 33.7238,
+          "TEST10_172_f1905": 33.9174,
+          "TEST11_078_f4977": 24.8753,
+          "TEST12_087_f2721": 17.2403,
+          "TEST13_133_f4593": 35.364,
+          "TEST14_146_f1761": 24.0087,
+          "TEST15_148_f0465": 25.4054
+        },
+        "count": 15,
+        "psnr": 29.5144,
+        "psnr_test03": 20.5273
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.0628,
+          "Crosswalk": 37.2012,
+          "DrivingPOV": 33.7941,
+          "FoodMarket": 31.9656,
+          "FoodMarket2": 36.8458,
+          "RitualDance": 29.3265,
+          "SquareAndTimelapse": 37.1402,
+          "Tango": 34.6763
+        },
+        "count": 392,
+        "psnr": 34.6266
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.0221,
+          "Crosswalk": 37.2584,
+          "DrivingPOV": 33.7288,
+          "FoodMarket": 31.9892,
+          "FoodMarket2": 36.769,
+          "RitualDance": 29.5596,
+          "SquareAndTimelapse": 37.1542,
+          "Tango": 34.707
+        },
+        "count": 392,
+        "psnr": 34.6485
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 34.1756,
+          "Crosswalk": 36.5049,
+          "DrivingPOV": 33.2651,
+          "FoodMarket": 32.187,
+          "FoodMarket2": 36.8171,
+          "RitualDance": 25.0331,
+          "SquareAndTimelapse": 35.9452,
+          "Tango": 34.7759
+        },
+        "count": 392,
+        "psnr": 33.588
+      }
+    },
+    "ifrnet_050": {
+      "description": "IFRNet (4.96M FP32, scale=0.5)",
+      "color_order": "rgb",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 36.1071
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.3746,
+          "TEST02_045_f0465": 37.6487,
+          "TEST03_081_f4833": 17.8209,
+          "TEST04_140_f3889": 24.7874,
+          "TEST05_158_f0321": 31.0374,
+          "TEST06_001_f0273": 38.5801,
+          "TEST07_076_f1889": 37.5405,
+          "TEST08_079_f0321": 30.7405,
+          "TEST09_112_f0177": 33.943,
+          "TEST10_172_f1905": 32.773,
+          "TEST11_078_f4977": 20.5575,
+          "TEST12_087_f2721": 14.4569,
+          "TEST13_133_f4593": 16.8427,
+          "TEST14_146_f1761": 17.7389,
+          "TEST15_148_f0465": 19.576
+        },
+        "count": 15,
+        "psnr": 26.1612,
+        "psnr_test03": 17.8209
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.3621,
+          "TEST02_045_f0465": 37.8512,
+          "TEST03_081_f4833": 17.9882,
+          "TEST04_140_f3889": 24.9012,
+          "TEST05_158_f0321": 30.7894,
+          "TEST06_001_f0273": 38.6711,
+          "TEST07_076_f1889": 37.63,
+          "TEST08_079_f0321": 31.1639,
+          "TEST09_112_f0177": 34.0697,
+          "TEST10_172_f1905": 33.0211,
+          "TEST11_078_f4977": 20.6606,
+          "TEST12_087_f2721": 14.4827,
+          "TEST13_133_f4593": 16.964,
+          "TEST14_146_f1761": 17.7482,
+          "TEST15_148_f0465": 18.9015
+        },
+        "count": 15,
+        "psnr": 26.2137,
+        "psnr_test03": 17.9882
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.5473,
+          "Crosswalk": 36.7003,
+          "DrivingPOV": 34.3132,
+          "FoodMarket": 31.7291,
+          "FoodMarket2": 37.6956,
+          "RitualDance": 28.5239,
+          "SquareAndTimelapse": 38.7848,
+          "Tango": 34.6675
+        },
+        "count": 392,
+        "psnr": 34.8702
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.476,
+          "Crosswalk": 36.7809,
+          "DrivingPOV": 34.271,
+          "FoodMarket": 31.7222,
+          "FoodMarket2": 37.5337,
+          "RitualDance": 28.7675,
+          "SquareAndTimelapse": 38.7928,
+          "Tango": 34.703
+        },
+        "count": 392,
+        "psnr": 34.8809
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 35.1021,
+          "Crosswalk": 36.3774,
+          "DrivingPOV": 33.6731,
+          "FoodMarket": 32.114,
+          "FoodMarket2": 37.7689,
+          "RitualDance": 24.1671,
+          "SquareAndTimelapse": 38.0395,
+          "Tango": 34.6537
+        },
+        "count": 392,
+        "psnr": 33.987
+      }
+    },
+    "emavfi_small_025": {
+      "description": "EMA-VFI-Small (14.6M FP32, down_scale=0.25)",
+      "color_order": "bgr",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 36.4798
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.2352,
+          "TEST02_045_f0465": 42.3712,
+          "TEST03_081_f4833": 20.5083,
+          "TEST04_140_f3889": 24.9883,
+          "TEST05_158_f0321": 31.0552,
+          "TEST06_001_f0273": 38.3914,
+          "TEST07_076_f1889": 36.9107,
+          "TEST08_079_f0321": 34.1641,
+          "TEST09_112_f0177": 33.621,
+          "TEST10_172_f1905": 33.9908,
+          "TEST11_078_f4977": 24.7189,
+          "TEST12_087_f2721": 19.6159,
+          "TEST13_133_f4593": 25.1436,
+          "TEST14_146_f1761": 23.6322,
+          "TEST15_148_f0465": 23.4562
+        },
+        "count": 15,
+        "psnr": 28.7202,
+        "psnr_test03": 20.5083
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.1043,
+          "TEST02_045_f0465": 42.6093,
+          "TEST03_081_f4833": 20.6836,
+          "TEST04_140_f3889": 25.2021,
+          "TEST05_158_f0321": 30.7517,
+          "TEST06_001_f0273": 38.4633,
+          "TEST07_076_f1889": 36.1628,
+          "TEST08_079_f0321": 33.9881,
+          "TEST09_112_f0177": 33.8558,
+          "TEST10_172_f1905": 33.0808,
+          "TEST11_078_f4977": 24.7131,
+          "TEST12_087_f2721": 19.5469,
+          "TEST13_133_f4593": 25.2116,
+          "TEST14_146_f1761": 23.7736,
+          "TEST15_148_f0465": 22.482
+        },
+        "count": 15,
+        "psnr": 28.5753,
+        "psnr_test03": 20.6836
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.7715,
+          "Crosswalk": 37.2911,
+          "DrivingPOV": 34.3394,
+          "FoodMarket": 32.4903,
+          "FoodMarket2": 37.7725,
+          "RitualDance": 29.6371,
+          "SquareAndTimelapse": 38.6663,
+          "Tango": 34.9159
+        },
+        "count": 392,
+        "psnr": 35.2355
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.7001,
+          "Crosswalk": 37.3338,
+          "DrivingPOV": 34.3087,
+          "FoodMarket": 32.5253,
+          "FoodMarket2": 37.6938,
+          "RitualDance": 29.8422,
+          "SquareAndTimelapse": 38.6578,
+          "Tango": 34.9432
+        },
+        "count": 392,
+        "psnr": 35.2506
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 35.0212,
+          "Crosswalk": 36.5821,
+          "DrivingPOV": 33.8207,
+          "FoodMarket": 32.7525,
+          "FoodMarket2": 37.7019,
+          "RitualDance": 25.1539,
+          "SquareAndTimelapse": 37.4905,
+          "Tango": 34.9668
+        },
+        "count": 392,
+        "psnr": 34.1862
+      }
+    },
+    "emavfi_small_050": {
+      "description": "EMA-VFI-Small (14.6M FP32, down_scale=0.5)",
+      "color_order": "bgr",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 36.4798
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 17.2532,
+          "TEST02_045_f0465": 41.5065,
+          "TEST03_081_f4833": 17.204,
+          "TEST04_140_f3889": 24.3797,
+          "TEST05_158_f0321": 29.7408,
+          "TEST06_001_f0273": 38.6451,
+          "TEST07_076_f1889": 35.156,
+          "TEST08_079_f0321": 28.553,
+          "TEST09_112_f0177": 33.6226,
+          "TEST10_172_f1905": 31.9824,
+          "TEST11_078_f4977": 21.2594,
+          "TEST12_087_f2721": 16.3972,
+          "TEST13_133_f4593": 17.0001,
+          "TEST14_146_f1761": 19.4164,
+          "TEST15_148_f0465": 18.8668
+        },
+        "count": 15,
+        "psnr": 26.0655,
+        "psnr_test03": 17.204
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 17.285,
+          "TEST02_045_f0465": 41.669,
+          "TEST03_081_f4833": 17.1866,
+          "TEST04_140_f3889": 24.4685,
+          "TEST05_158_f0321": 29.7201,
+          "TEST06_001_f0273": 38.7685,
+          "TEST07_076_f1889": 35.3124,
+          "TEST08_079_f0321": 29.4373,
+          "TEST09_112_f0177": 34.0049,
+          "TEST10_172_f1905": 32.2485,
+          "TEST11_078_f4977": 21.4265,
+          "TEST12_087_f2721": 16.43,
+          "TEST13_133_f4593": 17.0435,
+          "TEST14_146_f1761": 19.4035,
+          "TEST15_148_f0465": 18.4817
+        },
+        "count": 15,
+        "psnr": 26.1924,
+        "psnr_test03": 17.1866
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.9418,
+          "Crosswalk": 36.134,
+          "DrivingPOV": 34.6924,
+          "FoodMarket": 31.8347,
+          "FoodMarket2": 38.101,
+          "RitualDance": 28.8256,
+          "SquareAndTimelapse": 39.5809,
+          "Tango": 34.77
+        },
+        "count": 392,
+        "psnr": 35.1101
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.8389,
+          "Crosswalk": 36.1503,
+          "DrivingPOV": 34.648,
+          "FoodMarket": 31.8297,
+          "FoodMarket2": 37.9623,
+          "RitualDance": 29.1115,
+          "SquareAndTimelapse": 39.5853,
+          "Tango": 34.7972
+        },
+        "count": 392,
+        "psnr": 35.1154
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 35.5431,
+          "Crosswalk": 36.0295,
+          "DrivingPOV": 33.9491,
+          "FoodMarket": 32.3937,
+          "FoodMarket2": 38.2768,
+          "RitualDance": 24.4291,
+          "SquareAndTimelapse": 38.8637,
+          "Tango": 34.7256
+        },
+        "count": 392,
+        "psnr": 34.2763
+      }
+    },
+    "emavfi_base_025": {
+      "description": "EMA-VFI-Base (65.9M FP32, down_scale=0.25)",
+      "color_order": "bgr",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 36.872
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.5179,
+          "TEST02_045_f0465": 42.9567,
+          "TEST03_081_f4833": 21.0783,
+          "TEST04_140_f3889": 25.5144,
+          "TEST05_158_f0321": 31.629,
+          "TEST06_001_f0273": 38.7337,
+          "TEST07_076_f1889": 38.0439,
+          "TEST08_079_f0321": 33.7599,
+          "TEST09_112_f0177": 34.2359,
+          "TEST10_172_f1905": 35.1753,
+          "TEST11_078_f4977": 25.3412,
+          "TEST12_087_f2721": 20.6386,
+          "TEST13_133_f4593": 31.6592,
+          "TEST14_146_f1761": 23.915,
+          "TEST15_148_f0465": 25.0844
+        },
+        "count": 15,
+        "psnr": 29.7522,
+        "psnr_test03": 21.0783
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 18.8237,
+          "TEST02_045_f0465": 42.9778,
+          "TEST03_081_f4833": 20.8155,
+          "TEST04_140_f3889": 25.6488,
+          "TEST05_158_f0321": 31.3771,
+          "TEST06_001_f0273": 38.8432,
+          "TEST07_076_f1889": 38.0679,
+          "TEST08_079_f0321": 32.6692,
+          "TEST09_112_f0177": 34.0325,
+          "TEST10_172_f1905": 34.6135,
+          "TEST11_078_f4977": 25.564,
+          "TEST12_087_f2721": 20.576,
+          "TEST13_133_f4593": 29.9214,
+          "TEST14_146_f1761": 24.1859,
+          "TEST15_148_f0465": 25.0097
+        },
+        "count": 15,
+        "psnr": 29.5417,
+        "psnr_test03": 20.8155
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.9189,
+          "Crosswalk": 37.5683,
+          "DrivingPOV": 34.4888,
+          "FoodMarket": 32.8118,
+          "FoodMarket2": 37.5618,
+          "RitualDance": 30.2584,
+          "SquareAndTimelapse": 38.1721,
+          "Tango": 35.273
+        },
+        "count": 392,
+        "psnr": 35.3816
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 36.8684,
+          "Crosswalk": 37.5545,
+          "DrivingPOV": 34.4684,
+          "FoodMarket": 32.8062,
+          "FoodMarket2": 37.4169,
+          "RitualDance": 30.4247,
+          "SquareAndTimelapse": 38.1688,
+          "Tango": 35.3318
+        },
+        "count": 392,
+        "psnr": 35.3799
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 35.118,
+          "Crosswalk": 36.754,
+          "DrivingPOV": 33.8177,
+          "FoodMarket": 33.1364,
+          "FoodMarket2": 37.302,
+          "RitualDance": 25.7321,
+          "SquareAndTimelapse": 36.8651,
+          "Tango": 35.4704
+        },
+        "count": 392,
+        "psnr": 34.2744
+      }
+    },
+    "emavfi_base_050": {
+      "description": "EMA-VFI-Base (65.9M FP32, down_scale=0.5)",
+      "color_order": "bgr",
+      "vimeo90k_200_sanity": {
+        "count": 200,
+        "psnr": 36.872
+      },
+      "xtest4k_uhd_3840x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 17.5359,
+          "TEST02_045_f0465": 43.1207,
+          "TEST03_081_f4833": 17.8479,
+          "TEST04_140_f3889": 24.6596,
+          "TEST05_158_f0321": 30.8234,
+          "TEST06_001_f0273": 38.8138,
+          "TEST07_076_f1889": 37.7407,
+          "TEST08_079_f0321": 30.4534,
+          "TEST09_112_f0177": 34.4077,
+          "TEST10_172_f1905": 31.4107,
+          "TEST11_078_f4977": 23.5516,
+          "TEST12_087_f2721": 16.3946,
+          "TEST13_133_f4593": 17.4619,
+          "TEST14_146_f1761": 19.9742,
+          "TEST15_148_f0465": 19.7499
+        },
+        "count": 15,
+        "psnr": 26.9297,
+        "psnr_test03": 17.8479
+      },
+      "xtest4k_dci_4096x2160": {
+        "per_scene": {
+          "TEST01_003_f0433": 17.6269,
+          "TEST02_045_f0465": 43.1433,
+          "TEST03_081_f4833": 18.2442,
+          "TEST04_140_f3889": 24.7387,
+          "TEST05_158_f0321": 30.5347,
+          "TEST06_001_f0273": 38.9467,
+          "TEST07_076_f1889": 37.8854,
+          "TEST08_079_f0321": 30.6817,
+          "TEST09_112_f0177": 34.5923,
+          "TEST10_172_f1905": 32.2314,
+          "TEST11_078_f4977": 23.6385,
+          "TEST12_087_f2721": 16.4663,
+          "TEST13_133_f4593": 17.7698,
+          "TEST14_146_f1761": 20.1891,
+          "TEST15_148_f0465": 19.0727
+        },
+        "count": 15,
+        "psnr": 27.0508,
+        "psnr_test03": 18.2442
+      },
+      "xiph4k_uhd_3840x2160": {
+        "per_scene": {
+          "BoxingPractice": 37.2358,
+          "Crosswalk": 35.9146,
+          "DrivingPOV": 34.9451,
+          "FoodMarket": 32.3474,
+          "FoodMarket2": 38.474,
+          "RitualDance": 29.1936,
+          "SquareAndTimelapse": 39.7967,
+          "Tango": 35.1494
+        },
+        "count": 392,
+        "psnr": 35.3821
+      },
+      "xiph4k_full_4096x2160": {
+        "per_scene": {
+          "BoxingPractice": 37.1458,
+          "Crosswalk": 35.9178,
+          "DrivingPOV": 34.9186,
+          "FoodMarket": 32.3462,
+          "FoodMarket2": 38.303,
+          "RitualDance": 29.4644,
+          "SquareAndTimelapse": 39.7991,
+          "Tango": 35.1688
+        },
+        "count": 392,
+        "psnr": 35.383
+      },
+      "xiph4k_crop_2048x1080": {
+        "per_scene": {
+          "BoxingPractice": 35.9013,
+          "Crosswalk": 35.9794,
+          "DrivingPOV": 34.2004,
+          "FoodMarket": 32.7609,
+          "FoodMarket2": 38.5409,
+          "RitualDance": 24.7191,
+          "SquareAndTimelapse": 39.1288,
+          "Tango": 35.3354
+        },
+        "count": 392,
+        "psnr": 34.5708
+      }
+    }
+  },
+  "total_elapsed_sec": 2163.4
+}

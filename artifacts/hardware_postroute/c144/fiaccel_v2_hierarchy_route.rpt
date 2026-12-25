@@ -1,0 +1,86 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Fri Dec 25 07:56:03 2026
+| Host         : user-System-Product-Name running 64-bit Ubuntu 24.04.5 LTS
+| Command      : report_utilization -cells [get_cells -hierarchical -filter {NAME =~ */StreamVFI_1 || NAME == StreamVFI_1}] -hierarchical -hierarchical_depth 5 -file fiaccel_v2_hierarchy_route.rpt
+| Design       : level0_wrapper
+| Device       : xcu200-fsgd2104-2-e
+| Speed File   : -2
+| Design State : Physopt postRoute
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------------------------------------+---------------------------------------------------------+----------------+--------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+|                       Instance                       |                          Module                         |  PR Attribute  | Total PPLOCs | Total LUTs | Logic LUTs | LUTRAMs | SRLs |   FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++------------------------------------------------------+---------------------------------------------------------+----------------+--------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+| StreamVFI_1                                          |                                       ulp_StreamVFI_1_0 |                |            - |     274573 |     230433 |   41442 | 2698 | 280037 |    347 |     36 |   16 |       1465 |
+|   StreamVFI_1                                        |                                       ulp_StreamVFI_1_0 | Reconfigurable |            - |     274573 |     230433 |   41442 | 2698 | 280037 |    347 |     36 |   16 |       1465 |
+|     inst                                             |                             ulp_StreamVFI_1_0_StreamVFI | Reconfigurable |            - |     274573 |     230433 |   41442 | 2698 | 280037 |    347 |     36 |   16 |       1465 |
+|       (inst)                                         |                             ulp_StreamVFI_1_0_StreamVFI | Reconfigurable |            - |          0 |          0 |       0 |    0 |     38 |      0 |      0 |    0 |          0 |
+|       u_control_s_axi                                |                         ulp_StreamVFI_1_0_control_s_axi | Reconfigurable |            - |        610 |        610 |       0 |    0 |    539 |      0 |      0 |    0 |          0 |
+|       u_v2_top                                       |                                ulp_StreamVFI_1_0_v2_top | Reconfigurable |            - |     273963 |     229823 |   41442 | 2698 | 279460 |    347 |     36 |   16 |       1465 |
+|         (u_v2_top)                                   |                                ulp_StreamVFI_1_0_v2_top | Reconfigurable |            - |        212 |        184 |      28 |    0 |     19 |      0 |      0 |    0 |          0 |
+|         u_engine                                     |                             ulp_StreamVFI_1_0_v2_engine | Reconfigurable |            - |     269028 |     225276 |   41054 | 2698 | 270638 |    341 |     36 |   16 |       1465 |
+|           (u_engine)                                 |                             ulp_StreamVFI_1_0_v2_engine | Reconfigurable |            - |        831 |        831 |       0 |    0 |   1285 |      0 |      0 |    0 |          1 |
+|           u_cfg_slr1_to_slr0                         |                       ulp_StreamVFI_1_0_v2_slr_bus_pipe | Reconfigurable |            - |          0 |          0 |       0 |    0 |    223 |      0 |      0 |    0 |          0 |
+|           u_cfg_slr1_to_slr2                         |                    ulp_StreamVFI_1_0_v2_slr_bus_pipe__1 | Reconfigurable |            - |          0 |          0 |       0 |    0 |    187 |      0 |      0 |    0 |          0 |
+|           u_dim_slr1_to_slr2                         |       ulp_StreamVFI_1_0_v2_slr_bus_pipe__parameterized0 | Reconfigurable |            - |          0 |          0 |       0 |    0 |     64 |      0 |      0 |    0 |          0 |
+|           u_err_slr2_to_slr1                         |       ulp_StreamVFI_1_0_v2_slr_bus_pipe__parameterized2 | Reconfigurable |            - |          0 |          0 |       0 |    0 |      4 |      0 |      0 |    0 |          0 |
+|           u_flow_upscale_slr0                        |                    ulp_StreamVFI_1_0_x2_flow_upscale_4k | Reconfigurable |            - |      13602 |       7231 |    6226 |  145 |  12424 |      0 |      2 |    0 |         54 |
+|           u_out_pack_slr0                            |                      ulp_StreamVFI_1_0_x2_out_pack_slr0 | Reconfigurable |            - |      10331 |      10129 |      74 |  128 |   6587 |      0 |      0 |    0 |          0 |
+|           u_param_slr1_to_slr0                       |       ulp_StreamVFI_1_0_v2_slr_bus_pipe__parameterized1 | Reconfigurable |            - |          0 |          0 |       0 |    0 |   1357 |      0 |      0 |    0 |          0 |
+|           u_rst_slr0                                 |           ulp_StreamVFI_1_0_v2_rst_sync__parameterized0 | Reconfigurable |            - |          0 |          0 |       0 |    0 |      7 |      0 |      0 |    0 |          0 |
+|           u_rst_slr1                                 |        ulp_StreamVFI_1_0_v2_rst_sync__parameterized0__1 | Reconfigurable |            - |          0 |          0 |       0 |    0 |      7 |      0 |      0 |    0 |          0 |
+|           u_rst_slr2                                 |           ulp_StreamVFI_1_0_v2_rst_sync__parameterized1 | Reconfigurable |            - |          0 |          0 |       0 |    0 |      5 |      0 |      0 |    0 |          0 |
+|           u_s2_tile_dma                              |                        ulp_StreamVFI_1_0_v2_s2_tile_dma | Reconfigurable |            - |       4446 |       3887 |     552 |    7 |   5810 |     14 |      0 |    0 |          0 |
+|           u_slr0_to_slr1_cache_req                   |    ulp_StreamVFI_1_0_v2_slr_credit_pipe__parameterized3 | Reconfigurable |            - |         63 |         31 |      32 |    0 |    304 |      0 |      0 |    0 |          0 |
+|           u_slr0_to_slr1_out_rgb                     |    ulp_StreamVFI_1_0_v2_slr_credit_pipe__parameterized4 | Reconfigurable |            - |        105 |         31 |      74 |    0 |    705 |      0 |      0 |    0 |          0 |
+|           u_slr0_to_slr1_pyr_req                     |    ulp_StreamVFI_1_0_v2_slr_credit_pipe__parameterized1 | Reconfigurable |            - |        208 |         24 |     184 |    0 |   1672 |      0 |      0 |    0 |          0 |
+|           u_slr1_to_slr0_cache_rsp                   | ulp_StreamVFI_1_0_v2_slr_credit_pipe__parameterized4__1 | Reconfigurable |            - |        107 |         33 |      74 |    0 |    705 |      0 |      0 |    0 |          0 |
+|           u_slr1_to_slr0_f16                         |                 ulp_StreamVFI_1_0_v2_slr_credit_pipe__4 | Reconfigurable |            - |        108 |         32 |      76 |    0 |    709 |      0 |      0 |    0 |          0 |
+|           u_slr1_to_slr0_f8                          |                    ulp_StreamVFI_1_0_v2_slr_credit_pipe | Reconfigurable |            - |        107 |         31 |      76 |    0 |    709 |      0 |      0 |    0 |          0 |
+|           u_slr1_to_slr0_lr_rgb                      |    ulp_StreamVFI_1_0_v2_slr_credit_pipe__parameterized0 | Reconfigurable |            - |         47 |         31 |      16 |    0 |    171 |      0 |      0 |    0 |          0 |
+|           u_slr1_to_slr0_pyr_rsp                     |    ulp_StreamVFI_1_0_v2_slr_credit_pipe__parameterized2 | Reconfigurable |            - |        171 |         23 |     148 |    0 |   1360 |      0 |      0 |    0 |          0 |
+|           u_slr1_to_slr2_tload                       |                 ulp_StreamVFI_1_0_v2_slr_credit_pipe__1 | Reconfigurable |            - |        107 |         31 |      76 |    0 |    710 |      0 |      0 |    0 |          0 |
+|           u_slr1_to_slr2_wload                       |                 ulp_StreamVFI_1_0_v2_slr_credit_pipe__2 | Reconfigurable |            - |        107 |         31 |      76 |    0 |    710 |      0 |      0 |    0 |          0 |
+|           u_slr2_to_slr1_tstore                      |                 ulp_StreamVFI_1_0_v2_slr_credit_pipe__3 | Reconfigurable |            - |        107 |         31 |      76 |    0 |    709 |      0 |      0 |    0 |          0 |
+|           u_stage1_slr1                              |                     ulp_StreamVFI_1_0_v2_encoder_stage1 | Reconfigurable |            - |      16689 |      12081 |    4518 |   90 |  27267 |     38 |      0 |    0 |        108 |
+|           u_stage2_slr2                              |                         ulp_StreamVFI_1_0_v2_xfm_stage2 | Reconfigurable |            - |     145389 |     137121 |    6894 | 1374 | 124708 |    169 |     23 |   16 |        755 |
+|           u_stage3_slr0                              |                     ulp_StreamVFI_1_0_v2_decoder_stage3 | Reconfigurable |            - |      49371 |      30099 |   19062 |  210 |  59617 |     84 |     11 |    0 |        479 |
+|           u_stat_slr0_to_slr1                        |       ulp_StreamVFI_1_0_v2_slr_bus_pipe__parameterized3 | Reconfigurable |            - |          0 |          0 |       0 |    0 |    267 |      0 |      0 |    0 |          0 |
+|           u_synth_slr0                               |                           ulp_StreamVFI_1_0_x2_synth_4k | Reconfigurable |            - |      27139 |      23575 |    2820 |  744 |  22355 |     36 |      0 |    0 |         68 |
+|         u_input_dma                                  |                        ulp_StreamVFI_1_0_x2_clfc_rd_dma | Reconfigurable |            - |       1666 |       1546 |     120 |    0 |   1210 |      2 |      0 |    0 |          0 |
+|           (u_input_dma)                              |                        ulp_StreamVFI_1_0_x2_clfc_rd_dma | Reconfigurable |            - |        226 |        114 |     112 |    0 |    412 |      0 |      0 |    0 |          0 |
+|           u_dec                                      |                       ulp_StreamVFI_1_0_x2_clfc_dec_8x1 | Reconfigurable |            - |       1150 |       1150 |       0 |    0 |    540 |      0 |      0 |    0 |          0 |
+|           u_rd                                       |                             ulp_StreamVFI_1_0_fi_rd_dma | Reconfigurable |            - |        292 |        284 |       8 |    0 |    258 |      2 |      0 |    0 |          0 |
+|         u_noc_m00                                    |                                ulp_StreamVFI_1_0_fi_axi | Reconfigurable |            - |        288 |        288 |       0 |    0 |    940 |      0 |      0 |    0 |          0 |
+|           (u_noc_m00)                                |                                ulp_StreamVFI_1_0_fi_axi | Reconfigurable |            - |        154 |        154 |       0 |    0 |    428 |      0 |      0 |    0 |          0 |
+|           response_bytes[0].assembler                |                ulp_StreamVFI_1_0_fi_axi_response_buffer | Reconfigurable |            - |          4 |          4 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|           response_bytes[1].assembler                |              ulp_StreamVFI_1_0_fi_axi_response_buffer_0 | Reconfigurable |            - |        132 |        132 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|         u_noc_m01                                    |                ulp_StreamVFI_1_0_fi_axi__parameterized0 | Reconfigurable |            - |       2203 |       2119 |      84 |    0 |   5774 |      0 |      0 |    0 |          0 |
+|           (u_noc_m01)                                |                ulp_StreamVFI_1_0_fi_axi__parameterized0 | Reconfigurable |            - |        898 |        898 |       0 |    0 |   3269 |      0 |      0 |    0 |          0 |
+|           registered_w_channel.write_output_pipeline |                         ulp_StreamVFI_1_0_fi_slr_credit | Reconfigurable |            - |        779 |        695 |      84 |    0 |    457 |      0 |      0 |    0 |          0 |
+|           response_bytes[0].assembler                |              ulp_StreamVFI_1_0_fi_axi_response_buffer_1 | Reconfigurable |            - |          3 |          3 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|           response_bytes[1].assembler                |              ulp_StreamVFI_1_0_fi_axi_response_buffer_2 | Reconfigurable |            - |          2 |          2 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|           response_bytes[2].assembler                |              ulp_StreamVFI_1_0_fi_axi_response_buffer_3 | Reconfigurable |            - |          3 |          3 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|           response_bytes[3].assembler                |              ulp_StreamVFI_1_0_fi_axi_response_buffer_4 | Reconfigurable |            - |        258 |        258 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|           response_bytes[4].assembler                |              ulp_StreamVFI_1_0_fi_axi_response_buffer_5 | Reconfigurable |            - |          3 |          3 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|           response_bytes[5].assembler                |              ulp_StreamVFI_1_0_fi_axi_response_buffer_6 | Reconfigurable |            - |          4 |          4 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|           response_bytes[6].assembler                |              ulp_StreamVFI_1_0_fi_axi_response_buffer_7 | Reconfigurable |            - |          3 |          3 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|           response_bytes[7].assembler                |              ulp_StreamVFI_1_0_fi_axi_response_buffer_8 | Reconfigurable |            - |        259 |        259 |       0 |    0 |    256 |      0 |      0 |    0 |          0 |
+|         u_noc_m02                                    |                       ulp_StreamVFI_1_0_v2_cache_rd_axi | Reconfigurable |            - |        161 |         87 |      74 |    0 |    372 |      2 |      0 |    0 |          0 |
+|         u_output_dma                                 |                        ulp_StreamVFI_1_0_x2_clfc_wr_dma | Reconfigurable |            - |        409 |        327 |      82 |    0 |    498 |      2 |      0 |    0 |          0 |
+|         u_top_rst_tree                               |                           ulp_StreamVFI_1_0_v2_rst_sync | Reconfigurable |            - |          0 |          0 |       0 |    0 |      9 |      0 |      0 |    0 |          0 |
++------------------------------------------------------+---------------------------------------------------------+----------------+--------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

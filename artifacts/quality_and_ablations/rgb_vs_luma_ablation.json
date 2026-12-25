@@ -1,0 +1,201 @@
+{
+  "protocol": "1-factor Stage-3 RGB vs BT.601 Luma ablation: identical Stage 1+2 from ckpt_x2_float_ccm_ep300/fiaccel_x2_298_34.13.pkl (decoder.* stripped, {'kept_keys': 67, 'stripped_decoder_keys': 12}), identical (48,48) hidden ch & 1x1 heads, seed=42, 20ep CCM (max_t_step_size=32, lr 2e-4->1e-5, bs=64).",
+  "rgb_1x1_48": {
+    "arm": "rgb_1x1_48",
+    "ckpt": "ckpt_x2_ablation_s3_rgb_1x1/fiaccel_x2_19_33.90.pkl",
+    "params": 669850,
+    "params_m": 0.6698,
+    "Vimeo90K": {
+      "count": 3782,
+      "psnr": 33.900620052008826,
+      "ssim": 0.9690135266495911,
+      "ssim_2d": 0.9514799922594376,
+      "lpips": 0.03784566903249215
+    },
+    "UCF101": {
+      "count": 379,
+      "psnr": 34.88083755416796,
+      "ssim": 0.9674589904442941,
+      "lpips": 0.031252879892444574
+    },
+    "Middlebury": {
+      "count": 12,
+      "ie": 2.618465026219686,
+      "psnr": 34.50398397039451,
+      "ssim": 0.972800056139628,
+      "lpips": 0.04025605693459511
+    },
+    "SNU_FILM_easy": {
+      "count": 310,
+      "psnr": 39.31133755784831,
+      "ssim": 0.9892372454366376,
+      "lpips": 0.025352549423358493
+    },
+    "SNU_FILM_medium": {
+      "count": 310,
+      "psnr": 35.024386882804514,
+      "ssim": 0.975757441405327,
+      "lpips": 0.040535639222493515
+    },
+    "SNU_FILM_hard": {
+      "count": 310,
+      "psnr": 29.61338699294938,
+      "ssim": 0.9276898970527033,
+      "lpips": 0.0725666677774561
+    },
+    "SNU_FILM_extreme": {
+      "count": 310,
+      "psnr": 24.378495281717374,
+      "ssim": 0.8500994832284989,
+      "lpips": 0.1293094309933123
+    },
+    "Xiph_2K": {
+      "count": 392,
+      "psnr": 34.88652109736705,
+      "ssim": 0.9258915973797686,
+      "lpips": 0.07293990132760028
+    },
+    "Xiph_4K": {
+      "count": 392,
+      "psnr": 33.22861635681659,
+      "ssim": 0.8841572834828785,
+      "lpips": 0.11836565542509969
+    },
+    "XTest_4K_UHD_t32_psnr": 28.2701,
+    "XTest_4K_DCI_t32_psnr": 28.3469,
+    "Xiph_UHD_3840x2160": {
+      "n_pairs": 392,
+      "psnr": 33.8876,
+      "per_scene": {
+        "BoxingPractice": 35.4219,
+        "Crosswalk": 36.4368,
+        "DrivingPOV": 33.1651,
+        "FoodMarket": 31.6534,
+        "FoodMarket2": 35.9667,
+        "RitualDance": 28.6329,
+        "SquareAndTimelapse": 36.1416,
+        "Tango": 33.6822
+      }
+    }
+  },
+  "luma_1x1_48": {
+    "arm": "luma_1x1_48",
+    "ckpt": "ckpt_x2_ablation_s3_luma_1x1/fiaccel_x2_19_33.83.pkl",
+    "params": 664666,
+    "params_m": 0.6647,
+    "Vimeo90K": {
+      "count": 3782,
+      "psnr": 33.83832714861502,
+      "ssim": 0.9684271712677621,
+      "ssim_2d": 0.9506227705826651,
+      "lpips": 0.0393370339434359
+    },
+    "UCF101": {
+      "count": 379,
+      "psnr": 34.90406093367764,
+      "ssim": 0.967363033728738,
+      "lpips": 0.03162274575885324
+    },
+    "Middlebury": {
+      "count": 12,
+      "ie": 2.6404599646727243,
+      "psnr": 34.43828800558348,
+      "ssim": 0.9721944282452265,
+      "lpips": 0.041232491843402386
+    },
+    "SNU_FILM_easy": {
+      "count": 310,
+      "psnr": 39.25720063335296,
+      "ssim": 0.9891255344113996,
+      "lpips": 0.025815357099993216
+    },
+    "SNU_FILM_medium": {
+      "count": 310,
+      "psnr": 35.00017397005085,
+      "ssim": 0.9755600354363841,
+      "lpips": 0.04143536099337883
+    },
+    "SNU_FILM_hard": {
+      "count": 310,
+      "psnr": 29.630549425102135,
+      "ssim": 0.9274601334525693,
+      "lpips": 0.07385563204072476
+    },
+    "SNU_FILM_extreme": {
+      "count": 310,
+      "psnr": 24.47135243233002,
+      "ssim": 0.849976064216706,
+      "lpips": 0.1306149266787895
+    },
+    "Xiph_2K": {
+      "count": 392,
+      "psnr": 34.81531329499823,
+      "ssim": 0.9258555579837462,
+      "lpips": 0.07389337789476375
+    },
+    "Xiph_4K": {
+      "count": 392,
+      "psnr": 33.16919663055357,
+      "ssim": 0.8836859185696833,
+      "lpips": 0.11908196235949896
+    },
+    "XTest_4K_UHD_t32_psnr": 28.0604,
+    "XTest_4K_DCI_t32_psnr": 28.2216,
+    "Xiph_UHD_3840x2160": {
+      "n_pairs": 392,
+      "psnr": 33.8267,
+      "per_scene": {
+        "BoxingPractice": 35.3412,
+        "Crosswalk": 36.4399,
+        "DrivingPOV": 33.2026,
+        "FoodMarket": 31.6509,
+        "FoodMarket2": 35.8327,
+        "RitualDance": 28.6288,
+        "SquareAndTimelapse": 35.9079,
+        "Tango": 33.6098
+      }
+    }
+  },
+  "paired_bootstrap_rgb_minus_luma": {
+    "Vimeo90K": {
+      "n": 3782,
+      "mean_rgb": 33.9006,
+      "mean_luma": 33.8383,
+      "mean_diff_rgb_minus_luma": 0.0623,
+      "ci95": [
+        0.0547,
+        0.0702
+      ],
+      "rgb_win_rate_pct": 65.42,
+      "p_value": 3.045e-57,
+      "significant_95": true
+    },
+    "SNU_Extreme": {
+      "n": 310,
+      "mean_rgb": 24.3779,
+      "mean_luma": 24.4678,
+      "mean_diff_rgb_minus_luma": -0.0899,
+      "ci95": [
+        -0.132,
+        -0.0522
+      ],
+      "rgb_win_rate_pct": 31.29,
+      "p_value": 1.077e-05,
+      "significant_95": true
+    },
+    "Xiph_UHD": {
+      "n": 392,
+      "mean_rgb": 33.8876,
+      "mean_luma": 33.8267,
+      "mean_diff_rgb_minus_luma": 0.0608,
+      "ci95": [
+        0.0475,
+        0.0735
+      ],
+      "rgb_win_rate_pct": 73.21,
+      "p_value": 7.512e-20,
+      "significant_95": true
+    }
+  },
+  "total_elapsed_sec": 1284.1
+}

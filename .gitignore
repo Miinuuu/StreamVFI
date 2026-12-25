@@ -1,0 +1,49 @@
+# Build artifacts
+build/
+*.xo
+*.xclbin
+!hw/u200/hw_emu/StreamVFI.xclbin
+!hw/u200/prebuilt/StreamVFI.xclbin
+*.xclbin.link_summary
+*.xclbin.info
+!artifacts/hardware_postroute/c144/StreamVFI.xclbin.info
+*.dcp
+*.bit
+*.ltx
+*.log
+*.jou
+*.pb
+*.str
+*.vvp
+.Xil/
+_x/
+.run/
+
+# Simulation & host binaries
+hw/host/bench_u200
+hw/host/bench_u200_clfc_test
+hw/tb/vec_unit/
+hw/tb/vec_out/
+rtl_e2e_out.txt
+x2_4k_perf_*.txt
+x2_4k_60fps_perf_out.txt
+
+# Private software / model tree (not included in public release)
+sw/
+
+# Checkpoints / large weights (distributed externally)
+*.pkl
+*.pth
+*.pt
+hw/export_x2/config_x2.hex
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# OS / Editor
+.DS_Store
+*.swp
+docs/assets/streamvfi_rtl_top.svg

@@ -1,0 +1,534 @@
+{
+ "batch": 60,
+ "frames": 50,
+ "stage2_mb_per_frame": 28.27,
+ "channel_gbs": 16.8,
+ "baseline_bbb_uhd4k_fps": {
+  "before": 34.5873,
+  "after": 34.5872
+ },
+ "runs": [
+  {
+   "seq": "BoxingPractice",
+   "res": "uhd4k",
+   "cycles_per_frame": 8686734.0333,
+   "fps": 34.5354,
+   "fmr_skip_pct": 5.9538,
+   "last_frame": {
+    "cache_rd_mb": 72.444416,
+    "total_mb": 135.46038613333332,
+    "cache_amplification_x": 2.183533950617284,
+    "bandwidth_gbs": 4.6781786192691195,
+    "channel_pct": 27.84630130517333
+   },
+   "pair_mean": {
+    "cache_rd_mb": 72.1688215504,
+    "total_mb": 135.18479168373332,
+    "cache_amplification_x": 2.1752273084972993,
+    "bandwidth_gbs": 4.668660854714404,
+    "channel_pct": 27.789647944728596
+   },
+   "serial_fps": 15.4,
+   "serial_cycles": {
+    "min_cycles": 19346412,
+    "p50_cycles": 19430983,
+    "avg_cycles": 19480457.5102,
+    "p95_cycles": 19810857,
+    "max_cycles": 20245990
+   },
+   "serial_fmr_skip_pct": 5.8534,
+   "run_sec": 6.3
+  },
+  {
+   "seq": "BoxingPractice",
+   "res": "dci4k",
+   "cycles_per_frame": 8939015.6833,
+   "fps": 33.5607,
+   "fmr_skip_pct": 6.2499,
+   "last_frame": {
+    "cache_rd_mb": 95.409792,
+    "total_mb": 160.63595253333335,
+    "cache_amplification_x": 2.69599609375,
+    "bandwidth_gbs": 5.39105501218544,
+    "channel_pct": 32.08961316777047
+   },
+   "pair_mean": {
+    "cache_rd_mb": 82.82417632639999,
+    "total_mb": 148.05033685973333,
+    "cache_amplification_x": 2.340364140444155,
+    "bandwidth_gbs": 4.968672940248452,
+    "channel_pct": 29.57543416814555
+   },
+   "serial_fps": 14.9426,
+   "serial_cycles": {
+    "min_cycles": 19492210,
+    "p50_cycles": 19968029,
+    "avg_cycles": 20076766.6531,
+    "p95_cycles": 20734745,
+    "max_cycles": 22096166
+   },
+   "serial_fmr_skip_pct": 6.16,
+   "run_sec": 6.8
+  },
+  {
+   "seq": "Crosswalk",
+   "res": "uhd4k",
+   "cycles_per_frame": 8730735.4667,
+   "fps": 34.3614,
+   "fmr_skip_pct": 4.1687,
+   "last_frame": {
+    "cache_rd_mb": 96.891392,
+    "total_mb": 159.9173061333333,
+    "cache_amplification_x": 2.9203858024691356,
+    "bandwidth_gbs": 5.49498252296992,
+    "channel_pct": 32.70822930339238
+   },
+   "pair_mean": {
+    "cache_rd_mb": 105.6515918368,
+    "total_mb": 168.67750597013332,
+    "cache_amplification_x": 3.184425390528549,
+    "bandwidth_gbs": 5.79599525364214,
+    "channel_pct": 34.49997174786988
+   },
+   "serial_fps": 14.9283,
+   "serial_cycles": {
+    "min_cycles": 19644349,
+    "p50_cycles": 20047768,
+    "avg_cycles": 20096034.2653,
+    "p95_cycles": 20639418,
+    "max_cycles": 20877691
+   },
+   "serial_fmr_skip_pct": 4.568,
+   "run_sec": 6.4
+  },
+  {
+   "seq": "Crosswalk",
+   "res": "dci4k",
+   "cycles_per_frame": 10138500.8167,
+   "fps": 29.5902,
+   "fmr_skip_pct": 4.4917,
+   "last_frame": {
+    "cache_rd_mb": 105.782912,
+    "total_mb": 171.01886666666667,
+    "cache_amplification_x": 2.989109519675926,
+    "bandwidth_gbs": 5.06048246844,
+    "channel_pct": 30.121919454999997
+   },
+   "pair_mean": {
+    "cache_rd_mb": 113.2124865312,
+    "total_mb": 178.44844119786666,
+    "cache_amplification_x": 3.199047131890191,
+    "bandwidth_gbs": 5.280325064733114,
+    "channel_pct": 31.430506337697107
+   },
+   "serial_fps": 14.1195,
+   "serial_cycles": {
+    "min_cycles": 20413250,
+    "p50_cycles": 21243356,
+    "avg_cycles": 21247230.8163,
+    "p95_cycles": 22194559,
+    "max_cycles": 22272602
+   },
+   "serial_fmr_skip_pct": 4.9033,
+   "run_sec": 6.9
+  },
+  {
+   "seq": "DrivingPOV",
+   "res": "uhd4k",
+   "cycles_per_frame": 8676002.9167,
+   "fps": 34.5781,
+   "fmr_skip_pct": 12.1846,
+   "last_frame": {
+    "cache_rd_mb": 73.45088,
+    "total_mb": 136.43214079999998,
+    "cache_amplification_x": 2.213869598765432,
+    "bandwidth_gbs": 4.717564207796479,
+    "channel_pct": 28.080739332121897
+   },
+   "pair_mean": {
+    "cache_rd_mb": 65.643564408,
+    "total_mb": 128.624825208,
+    "cache_amplification_x": 1.9785507212094908,
+    "bandwidth_gbs": 4.447602068524745,
+    "channel_pct": 26.473821836456814
+   },
+   "serial_fps": 15.4668,
+   "serial_cycles": {
+    "min_cycles": 19352419,
+    "p50_cycles": 19371038,
+    "avg_cycles": 19396399.6939,
+    "p95_cycles": 19511698,
+    "max_cycles": 19586003
+   },
+   "serial_fmr_skip_pct": 12.2003,
+   "run_sec": 6.5
+  },
+  {
+   "seq": "DrivingPOV",
+   "res": "dci4k",
+   "cycles_per_frame": 8712221.15,
+   "fps": 34.4344,
+   "fmr_skip_pct": 12.6195,
+   "last_frame": {
+    "cache_rd_mb": 81.77856,
+    "total_mb": 146.9692384,
+    "cache_amplification_x": 2.310818142361111,
+    "bandwidth_gbs": 5.060797542760959,
+    "channel_pct": 30.123794897386663
+   },
+   "pair_mean": {
+    "cache_rd_mb": 71.7127993472,
+    "total_mb": 136.90347774720001,
+    "cache_amplification_x": 2.0263897746672455,
+    "bandwidth_gbs": 4.7141891141381835,
+    "channel_pct": 28.060649488917758
+   },
+   "serial_fps": 15.3541,
+   "serial_cycles": {
+    "min_cycles": 19367217,
+    "p50_cycles": 19491035,
+    "avg_cycles": 19538744.4082,
+    "p95_cycles": 19882431,
+    "max_cycles": 19973405
+   },
+   "serial_fmr_skip_pct": 12.6014,
+   "run_sec": 6.7
+  },
+  {
+   "seq": "FoodMarket",
+   "res": "uhd4k",
+   "cycles_per_frame": 8681802.4667,
+   "fps": 34.555,
+   "fmr_skip_pct": 2.0802,
+   "last_frame": {
+    "cache_rd_mb": 77.09056,
+    "total_mb": 140.12810826666666,
+    "cache_amplification_x": 2.3235725308641975,
+    "bandwidth_gbs": 4.842126781154666,
+    "channel_pct": 28.822183221158724
+   },
+   "pair_mean": {
+    "cache_rd_mb": 84.3622373872,
+    "total_mb": 147.39978565386667,
+    "cache_amplification_x": 2.5427468348283178,
+    "bandwidth_gbs": 5.093399593269362,
+    "channel_pct": 30.317854721841446
+   },
+   "serial_fps": 15.4363,
+   "serial_cycles": {
+    "min_cycles": 19360341,
+    "p50_cycles": 19408771,
+    "avg_cycles": 19434650.551,
+    "p95_cycles": 19615577,
+    "max_cycles": 19650037
+   },
+   "serial_fmr_skip_pct": 2.0728,
+   "run_sec": 6.4
+  },
+  {
+   "seq": "FoodMarket",
+   "res": "dci4k",
+   "cycles_per_frame": 8763394.15,
+   "fps": 34.2333,
+   "fmr_skip_pct": 2.0642,
+   "last_frame": {
+    "cache_rd_mb": 83.980672,
+    "total_mb": 149.23014933333334,
+    "cache_amplification_x": 2.373043258101852,
+    "bandwidth_gbs": 5.1086404711728,
+    "channel_pct": 30.40857423317143
+   },
+   "pair_mean": {
+    "cache_rd_mb": 92.060878368,
+    "total_mb": 157.31035570133335,
+    "cache_amplification_x": 2.601365785047743,
+    "bandwidth_gbs": 5.385252599830454,
+    "channel_pct": 32.055074998990804
+   },
+   "serial_fps": 15.1177,
+   "serial_cycles": {
+    "min_cycles": 19466951,
+    "p50_cycles": 19808876,
+    "avg_cycles": 19844325.7551,
+    "p95_cycles": 20317039,
+    "max_cycles": 20474633
+   },
+   "serial_fmr_skip_pct": 2.0677,
+   "run_sec": 6.9
+  },
+  {
+   "seq": "FoodMarket2",
+   "res": "uhd4k",
+   "cycles_per_frame": 8690953.2333,
+   "fps": 34.5187,
+   "fmr_skip_pct": 0.305,
+   "last_frame": {
+    "cache_rd_mb": 79.110016,
+    "total_mb": 142.1574528,
+    "cache_amplification_x": 2.384440586419753,
+    "bandwidth_gbs": 4.90709046596736,
+    "channel_pct": 29.208871821234286
+   },
+   "pair_mean": {
+    "cache_rd_mb": 86.63894465279999,
+    "total_mb": 149.6863814528,
+    "cache_amplification_x": 2.611368653935185,
+    "bandwidth_gbs": 5.166979295454768,
+    "channel_pct": 30.755829139611713
+   },
+   "serial_fps": 15.3564,
+   "serial_cycles": {
+    "min_cycles": 19387378,
+    "p50_cycles": 19525565,
+    "avg_cycles": 19535843.0612,
+    "p95_cycles": 19690385,
+    "max_cycles": 19706274
+   },
+   "serial_fmr_skip_pct": 0.2756,
+   "run_sec": 6.4
+  },
+  {
+   "seq": "FoodMarket2",
+   "res": "dci4k",
+   "cycles_per_frame": 8823389.3,
+   "fps": 34.0005,
+   "fmr_skip_pct": 0.3867,
+   "last_frame": {
+    "cache_rd_mb": 86.05632,
+    "total_mb": 151.3151418666667,
+    "cache_amplification_x": 2.4316948784722223,
+    "bandwidth_gbs": 5.144790481037601,
+    "channel_pct": 30.62375286331905
+   },
+   "pair_mean": {
+    "cache_rd_mb": 95.1466370608,
+    "total_mb": 160.40545892746667,
+    "cache_amplification_x": 2.688560120216652,
+    "bandwidth_gbs": 5.453865806263331,
+    "channel_pct": 32.46348694204363
+   },
+   "serial_fps": 14.9626,
+   "serial_cycles": {
+    "min_cycles": 19731353,
+    "p50_cycles": 20008670,
+    "avg_cycles": 20050040.449,
+    "p95_cycles": 20319623,
+    "max_cycles": 20415227
+   },
+   "serial_fmr_skip_pct": 0.3442,
+   "run_sec": 6.7
+  },
+  {
+   "seq": "RitualDance",
+   "res": "uhd4k",
+   "cycles_per_frame": 10603900.0167,
+   "fps": 28.2915,
+   "fmr_skip_pct": 18.0484,
+   "last_frame": {
+    "cache_rd_mb": 133.465856,
+    "total_mb": 196.41445226666667,
+    "cache_amplification_x": 4.022770061728395,
+    "bandwidth_gbs": 5.5568594763024,
+    "channel_pct": 33.0765445018
+   },
+   "pair_mean": {
+    "cache_rd_mb": 142.9165139584,
+    "total_mb": 205.86511022506664,
+    "cache_amplification_x": 4.307620622299383,
+    "bandwidth_gbs": 5.824232765932472,
+    "channel_pct": 34.66805217816948
+   },
+   "serial_fps": 13.3718,
+   "serial_cycles": {
+    "min_cycles": 20297652,
+    "p50_cycles": 22128026,
+    "avg_cycles": 22435268.3469,
+    "p95_cycles": 24278908,
+    "max_cycles": 30968863
+   },
+   "serial_fmr_skip_pct": 18.3071,
+   "run_sec": 6.6
+  },
+  {
+   "seq": "RitualDance",
+   "res": "dci4k",
+   "cycles_per_frame": 13265044.0667,
+   "fps": 22.6158,
+   "fmr_skip_pct": 18.4364,
+   "last_frame": {
+    "cache_rd_mb": 141.563904,
+    "total_mb": 206.72217866666668,
+    "cache_amplification_x": 4.000173611111111,
+    "bandwidth_gbs": 4.6751874482896,
+    "channel_pct": 27.828496716009525
+   },
+   "pair_mean": {
+    "cache_rd_mb": 147.6895973872,
+    "total_mb": 212.84787205386667,
+    "cache_amplification_x": 4.173267431957104,
+    "bandwidth_gbs": 4.813724904795838,
+    "channel_pct": 28.65312443330856
+   },
+   "serial_fps": 12.2511,
+   "serial_cycles": {
+    "min_cycles": 21489246,
+    "p50_cycles": 24314356,
+    "avg_cycles": 24487667.8571,
+    "p95_cycles": 26759841,
+    "max_cycles": 37514072
+   },
+   "serial_fmr_skip_pct": 18.6985,
+   "run_sec": 7.4
+  },
+  {
+   "seq": "SquareAndTimelapse",
+   "res": "uhd4k",
+   "cycles_per_frame": 8684692.1833,
+   "fps": 34.5435,
+   "fmr_skip_pct": 0.7928,
+   "last_frame": {
+    "cache_rd_mb": 70.648064,
+    "total_mb": 133.69278346666667,
+    "cache_amplification_x": 2.1293904320987656,
+    "bandwidth_gbs": 4.618216665680801,
+    "channel_pct": 27.489384914766667
+   },
+   "pair_mean": {
+    "cache_rd_mb": 71.8099539584,
+    "total_mb": 134.85467342506666,
+    "cache_amplification_x": 2.1644107457561725,
+    "bandwidth_gbs": 4.65835241145879,
+    "channel_pct": 27.728288163445182
+   },
+   "serial_fps": 15.4917,
+   "serial_cycles": {
+    "min_cycles": 19349090,
+    "p50_cycles": 19352452,
+    "avg_cycles": 19365189.0816,
+    "p95_cycles": 19431894,
+    "max_cycles": 19451854
+   },
+   "serial_fmr_skip_pct": 0.8063,
+   "run_sec": 6.6
+  },
+  {
+   "seq": "SquareAndTimelapse",
+   "res": "dci4k",
+   "cycles_per_frame": 8745876.3667,
+   "fps": 34.3019,
+   "fmr_skip_pct": 0.8387,
+   "last_frame": {
+    "cache_rd_mb": 74.262528,
+    "total_mb": 139.51883200000003,
+    "cache_amplification_x": 2.0984375,
+    "bandwidth_gbs": 4.785761023380802,
+    "channel_pct": 28.486672758219058
+   },
+   "pair_mean": {
+    "cache_rd_mb": 77.4585417136,
+    "total_mb": 142.71484571360003,
+    "cache_amplification_x": 2.188747313141999,
+    "bandwidth_gbs": 4.895390366183338,
+    "channel_pct": 29.139228370138913
+   },
+   "serial_fps": 15.3109,
+   "serial_cycles": {
+    "min_cycles": 19375591,
+    "p50_cycles": 19507278,
+    "avg_cycles": 19593828.5918,
+    "p95_cycles": 19976980,
+    "max_cycles": 20074948
+   },
+   "serial_fmr_skip_pct": 0.8575,
+   "run_sec": 7.0
+  },
+  {
+   "seq": "Tango",
+   "res": "uhd4k",
+   "cycles_per_frame": 8737406.9,
+   "fps": 34.3351,
+   "fmr_skip_pct": 3.4943,
+   "last_frame": {
+    "cache_rd_mb": 95.301376,
+    "total_mb": 158.33104693333334,
+    "cache_amplification_x": 2.8724614197530864,
+    "bandwidth_gbs": 5.4363123295606925,
+    "channel_pct": 32.35900196167079
+   },
+   "pair_mean": {
+    "cache_rd_mb": 107.62752,
+    "total_mb": 170.65719093333334,
+    "cache_amplification_x": 3.2439814814814816,
+    "bandwidth_gbs": 5.859531716415093,
+    "channel_pct": 34.87816497866126
+   },
+   "serial_fps": 14.8659,
+   "serial_cycles": {
+    "min_cycles": 19564258,
+    "p50_cycles": 20158089,
+    "avg_cycles": 20180424.3061,
+    "p95_cycles": 20736592,
+    "max_cycles": 21107211
+   },
+   "serial_fmr_skip_pct": 3.3596,
+   "run_sec": 6.5
+  },
+  {
+   "seq": "Tango",
+   "res": "dci4k",
+   "cycles_per_frame": 9942535.5833,
+   "fps": 30.1734,
+   "fmr_skip_pct": 3.8583,
+   "last_frame": {
+    "cache_rd_mb": 101.095296,
+    "total_mb": 166.3347792,
+    "cache_amplification_x": 2.8566514756944446,
+    "bandwidth_gbs": 5.018885826713281,
+    "channel_pct": 29.87432039710286
+   },
+   "pair_mean": {
+    "cache_rd_mb": 113.23172048960001,
+    "total_mb": 178.47120368960003,
+    "cache_amplification_x": 3.199590626175492,
+    "bandwidth_gbs": 5.385083017407777,
+    "channel_pct": 32.0540655798082
+   },
+   "serial_fps": 14.1728,
+   "serial_cycles": {
+    "min_cycles": 20469026,
+    "p50_cycles": 21117662,
+    "avg_cycles": 21167375.898,
+    "p95_cycles": 22016296,
+    "max_cycles": 22527158
+   },
+   "serial_fmr_skip_pct": 3.7075,
+   "run_sec": 7.0
+  }
+ ],
+ "summary": {
+  "uhd4k": {
+   "seqs": 8,
+   "fps_mean": 33.7148375,
+   "fps_min": 28.2915,
+   "fps_max": 34.5781,
+   "seqs_ge_30fps": 7,
+   "amp_last_mean": 2.631303047839506,
+   "amp_last_max": 4.022770061728395,
+   "amp_pair_mean": 2.7760414698169846,
+   "channel_pct_last_max": 33.0765445018,
+   "channel_pct_pair_mean_max": 34.87816497866126
+  },
+  "dci4k": {
+   "seqs": 8,
+   "fps_mean": 31.613775,
+   "fps_min": 22.6158,
+   "fps_max": 34.4344,
+   "seqs_ge_30fps": 6,
+   "amp_last_mean": 2.719490559895833,
+   "amp_last_max": 4.000173611111111,
+   "amp_pair_mean": 2.802166540442573,
+   "channel_pct_last_max": 32.08961316777047,
+   "channel_pct_pair_mean_max": 32.46348694204363
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "BBB": {
+  "72k": [
+   {
+    "batch": 1,
+    "total_cycles": 21116016,
+    "refill_lines": 4025092,
+    "amp": 1.941
+   }
+  ]
+ },
+ "TEST03": {
+  "72k": [
+   {
+    "batch": 1,
+    "total_cycles": 23187664,
+    "refill_lines": 7785296,
+    "amp": 3.754
+   }
+  ]
+ },
+ "TEST12": {
+  "72k": [
+   {
+    "batch": 1,
+    "total_cycles": 22743611,
+    "refill_lines": 7544996,
+    "amp": 3.639
+   }
+  ]
+ },
+ "RitualDance12": {
+  "72k": [
+   {
+    "batch": 2,
+    "total_cycles": 37603182,
+    "refill_lines": 11234116,
+    "amp": 5.418
+   }
+  ]
+ }
+}

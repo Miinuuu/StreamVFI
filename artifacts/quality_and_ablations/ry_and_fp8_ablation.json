@@ -1,0 +1,174 @@
+{
+  "ry_ablation": {
+    "XTest_4K_UHD": {
+      "n_pairs": 15,
+      "dy_gt16_pct": 0.1478,
+      "dy_gt30_pct": 0.0,
+      "max_abs_dy_half": 18.92,
+      "by_ry": {
+        "0": {
+          "mean_psnr": 28.4335,
+          "delta_vs_unclamped": 0.0,
+          "worst_frame_delta": 0.0,
+          "worst_frame": "TEST01_003_f0433"
+        },
+        "30": {
+          "mean_psnr": 28.4335,
+          "delta_vs_unclamped": 0.0,
+          "worst_frame_delta": 0.0,
+          "worst_frame": "TEST01_003_f0433"
+        },
+        "16": {
+          "mean_psnr": 28.4335,
+          "delta_vs_unclamped": 0.0,
+          "worst_frame_delta": -0.0,
+          "worst_frame": "TEST03_081_f4833"
+        },
+        "8": {
+          "mean_psnr": 28.3481,
+          "delta_vs_unclamped": -0.0854,
+          "worst_frame_delta": -1.0872,
+          "worst_frame": "TEST14_146_f1761"
+        },
+        "4": {
+          "mean_psnr": 28.2123,
+          "delta_vs_unclamped": -0.2212,
+          "worst_frame_delta": -0.8808,
+          "worst_frame": "TEST14_146_f1761"
+        }
+      }
+    },
+    "SNU_FILM_Hard": {
+      "n_pairs": 310,
+      "dy_gt16_pct": 0.1153,
+      "dy_gt30_pct": 0.0,
+      "max_abs_dy_half": 26.84,
+      "by_ry": {
+        "0": {
+          "mean_psnr": 29.741,
+          "delta_vs_unclamped": 0.0,
+          "worst_frame_delta": 0.0,
+          "worst_frame": "GOPRO_test_/GOPR0384_11_00/000017.png"
+        },
+        "30": {
+          "mean_psnr": 29.741,
+          "delta_vs_unclamped": 0.0,
+          "worst_frame_delta": 0.0,
+          "worst_frame": "GOPRO_test_/GOPR0384_11_00/000017.png"
+        },
+        "16": {
+          "mean_psnr": 29.7383,
+          "delta_vs_unclamped": -0.0027,
+          "worst_frame_delta": -0.5941,
+          "worst_frame": "YouTube_test/0013/00141.png"
+        },
+        "8": {
+          "mean_psnr": 29.7301,
+          "delta_vs_unclamped": -0.0109,
+          "worst_frame_delta": -0.8812,
+          "worst_frame": "YouTube_test/0013/00203.png"
+        },
+        "4": {
+          "mean_psnr": 29.6904,
+          "delta_vs_unclamped": -0.0506,
+          "worst_frame_delta": -1.5269,
+          "worst_frame": "YouTube_test/0018/01313.png"
+        }
+      }
+    },
+    "SNU_FILM_Extreme": {
+      "n_pairs": 310,
+      "dy_gt16_pct": 0.6838,
+      "dy_gt30_pct": 0.0,
+      "max_abs_dy_half": 28.89,
+      "by_ry": {
+        "0": {
+          "mean_psnr": 24.5949,
+          "delta_vs_unclamped": 0.0,
+          "worst_frame_delta": 0.0,
+          "worst_frame": "GOPRO_test_/GOPR0384_11_00/000017.png"
+        },
+        "30": {
+          "mean_psnr": 24.5949,
+          "delta_vs_unclamped": 0.0,
+          "worst_frame_delta": 0.0,
+          "worst_frame": "GOPRO_test_/GOPR0384_11_00/000017.png"
+        },
+        "16": {
+          "mean_psnr": 24.5913,
+          "delta_vs_unclamped": -0.0036,
+          "worst_frame_delta": -0.3689,
+          "worst_frame": "YouTube_test/0013/00245.png"
+        },
+        "8": {
+          "mean_psnr": 24.5825,
+          "delta_vs_unclamped": -0.0124,
+          "worst_frame_delta": -0.5459,
+          "worst_frame": "YouTube_test/0013/00245.png"
+        },
+        "4": {
+          "mean_psnr": 24.5836,
+          "delta_vs_unclamped": -0.0113,
+          "worst_frame_delta": -0.626,
+          "worst_frame": "YouTube_test/0003/00181.png"
+        }
+      }
+    },
+    "Xiph_UHD": {
+      "n_pairs": 392,
+      "dy_gt16_pct": 0.0131,
+      "dy_gt30_pct": 0.0,
+      "max_abs_dy_half": 26.06,
+      "by_ry": {
+        "0": {
+          "mean_psnr": 33.8815,
+          "delta_vs_unclamped": 0.0,
+          "worst_frame_delta": 0.0,
+          "worst_frame": "BoxingPractice/001"
+        },
+        "30": {
+          "mean_psnr": 33.8815,
+          "delta_vs_unclamped": 0.0,
+          "worst_frame_delta": 0.0,
+          "worst_frame": "BoxingPractice/001"
+        },
+        "16": {
+          "mean_psnr": 33.8813,
+          "delta_vs_unclamped": -0.0002,
+          "worst_frame_delta": -0.0537,
+          "worst_frame": "RitualDance/055"
+        },
+        "8": {
+          "mean_psnr": 33.8802,
+          "delta_vs_unclamped": -0.0014,
+          "worst_frame_delta": -0.241,
+          "worst_frame": "RitualDance/075"
+        },
+        "4": {
+          "mean_psnr": 33.8802,
+          "delta_vs_unclamped": -0.0013,
+          "worst_frame_delta": -0.2475,
+          "worst_frame": "RitualDance/075"
+        }
+      }
+    }
+  },
+  "fp8_ablation": {
+    "FP8_E5M2_deployed": {
+      "XTest_4K_UHD_psnr": 28.4335,
+      "SNU_FILM_Extreme_psnr": 24.5949
+    },
+    "FP16_no_fp8": {
+      "XTest_4K_UHD_psnr": 28.5065,
+      "SNU_FILM_Extreme_psnr": 24.6035
+    },
+    "INT8_dynamic_sym": {
+      "XTest_4K_UHD_psnr": 28.4541,
+      "SNU_FILM_Extreme_psnr": 24.5973
+    },
+    "INT8_pow2_sym": {
+      "XTest_4K_UHD_psnr": 28.4182,
+      "SNU_FILM_Extreme_psnr": 24.6093
+    }
+  }
+}

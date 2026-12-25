@@ -1,0 +1,767 @@
+{
+ "xclbin": "StreamVFI.xclbin",
+ "rule": "first run within 1 fps of 30",
+ "extra_runs_per_point": 4,
+ "bbb_clfc_fps": [
+  34.6012,
+  34.6016
+ ],
+ "runs": [
+  {
+   "scene": "TEST01_003_f0433",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 29.4206,
+   "bg_measured_gbs": 5.0629,
+   "hw_fps": 30.3651
+  },
+  {
+   "scene": "TEST01_003_f0433",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 29.4206,
+   "bg_measured_gbs": 5.0664,
+   "hw_fps": 30.6306
+  },
+  {
+   "scene": "TEST01_003_f0433",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 29.4206,
+   "bg_measured_gbs": 5.0689,
+   "hw_fps": 29.2311
+  },
+  {
+   "scene": "TEST01_003_f0433",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 29.4206,
+   "bg_measured_gbs": 5.059,
+   "hw_fps": 29.6429
+  },
+  {
+   "scene": "TEST02_045_f0465",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 30.852,
+   "bg_measured_gbs": 5.0675,
+   "hw_fps": 30.2441
+  },
+  {
+   "scene": "TEST02_045_f0465",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 30.852,
+   "bg_measured_gbs": 5.0667,
+   "hw_fps": 30.2206
+  },
+  {
+   "scene": "TEST02_045_f0465",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 30.852,
+   "bg_measured_gbs": 5.0672,
+   "hw_fps": 29.8537
+  },
+  {
+   "scene": "TEST02_045_f0465",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 30.852,
+   "bg_measured_gbs": 5.064,
+   "hw_fps": 30.6316
+  },
+  {
+   "scene": "TEST03_081_f4833",
+   "format": "clfc",
+   "level": "rw_20pct",
+   "rep": 1,
+   "first_fps": 30.2203,
+   "bg_measured_gbs": 3.5158,
+   "hw_fps": 30.0459
+  },
+  {
+   "scene": "TEST03_081_f4833",
+   "format": "clfc",
+   "level": "rw_20pct",
+   "rep": 2,
+   "first_fps": 30.2203,
+   "bg_measured_gbs": 3.5174,
+   "hw_fps": 29.9207
+  },
+  {
+   "scene": "TEST03_081_f4833",
+   "format": "clfc",
+   "level": "rw_20pct",
+   "rep": 3,
+   "first_fps": 30.2203,
+   "bg_measured_gbs": 3.5179,
+   "hw_fps": 30.294
+  },
+  {
+   "scene": "TEST03_081_f4833",
+   "format": "clfc",
+   "level": "rw_20pct",
+   "rep": 4,
+   "first_fps": 30.2203,
+   "bg_measured_gbs": 3.5144,
+   "hw_fps": 30.1691
+  },
+  {
+   "scene": "TEST04_140_f3889",
+   "format": "raw",
+   "level": "rw_10pct",
+   "rep": 1,
+   "first_fps": 30.6889,
+   "bg_measured_gbs": 1.8344,
+   "hw_fps": 30.515
+  },
+  {
+   "scene": "TEST04_140_f3889",
+   "format": "raw",
+   "level": "rw_10pct",
+   "rep": 2,
+   "first_fps": 30.6889,
+   "bg_measured_gbs": 1.8349,
+   "hw_fps": 30.6657
+  },
+  {
+   "scene": "TEST04_140_f3889",
+   "format": "raw",
+   "level": "rw_10pct",
+   "rep": 3,
+   "first_fps": 30.6889,
+   "bg_measured_gbs": 1.8349,
+   "hw_fps": 30.5047
+  },
+  {
+   "scene": "TEST04_140_f3889",
+   "format": "raw",
+   "level": "rw_10pct",
+   "rep": 4,
+   "first_fps": 30.6889,
+   "bg_measured_gbs": 1.8346,
+   "hw_fps": 30.6784
+  },
+  {
+   "scene": "TEST05_158_f0321",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 29.5753,
+   "bg_measured_gbs": 5.0683,
+   "hw_fps": 29.9089
+  },
+  {
+   "scene": "TEST05_158_f0321",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 29.5753,
+   "bg_measured_gbs": 5.067,
+   "hw_fps": 29.8085
+  },
+  {
+   "scene": "TEST05_158_f0321",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 29.5753,
+   "bg_measured_gbs": 5.0694,
+   "hw_fps": 29.2725
+  },
+  {
+   "scene": "TEST05_158_f0321",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 29.5753,
+   "bg_measured_gbs": 5.0678,
+   "hw_fps": 29.388
+  },
+  {
+   "scene": "TEST06_001_f0273",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 29.738,
+   "bg_measured_gbs": 5.0668,
+   "hw_fps": 29.0609
+  },
+  {
+   "scene": "TEST06_001_f0273",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 29.738,
+   "bg_measured_gbs": 5.0689,
+   "hw_fps": 28.8761
+  },
+  {
+   "scene": "TEST06_001_f0273",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 29.738,
+   "bg_measured_gbs": 5.068,
+   "hw_fps": 28.9744
+  },
+  {
+   "scene": "TEST06_001_f0273",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 29.738,
+   "bg_measured_gbs": 5.0669,
+   "hw_fps": 28.9166
+  },
+  {
+   "scene": "TEST07_076_f1889",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 30.9082,
+   "bg_measured_gbs": 5.0682,
+   "hw_fps": 30.3719
+  },
+  {
+   "scene": "TEST07_076_f1889",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 1,
+   "first_fps": 29.5697,
+   "bg_measured_gbs": 3.5136,
+   "hw_fps": 28.9378
+  },
+  {
+   "scene": "TEST07_076_f1889",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 30.9082,
+   "bg_measured_gbs": 5.0693,
+   "hw_fps": 30.2329
+  },
+  {
+   "scene": "TEST07_076_f1889",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 2,
+   "first_fps": 29.5697,
+   "bg_measured_gbs": 3.5154,
+   "hw_fps": 29.2983
+  },
+  {
+   "scene": "TEST07_076_f1889",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 30.9082,
+   "bg_measured_gbs": 5.0685,
+   "hw_fps": 30.2028
+  },
+  {
+   "scene": "TEST07_076_f1889",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 3,
+   "first_fps": 29.5697,
+   "bg_measured_gbs": 3.5141,
+   "hw_fps": 29.0926
+  },
+  {
+   "scene": "TEST07_076_f1889",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 30.9082,
+   "bg_measured_gbs": 5.0678,
+   "hw_fps": 30.2526
+  },
+  {
+   "scene": "TEST07_076_f1889",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 4,
+   "first_fps": 29.5697,
+   "bg_measured_gbs": 3.5127,
+   "hw_fps": 29.2718
+  },
+  {
+   "scene": "TEST08_079_f0321",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 30.1854,
+   "bg_measured_gbs": 5.0661,
+   "hw_fps": 29.4044
+  },
+  {
+   "scene": "TEST08_079_f0321",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 30.1854,
+   "bg_measured_gbs": 5.0666,
+   "hw_fps": 29.5572
+  },
+  {
+   "scene": "TEST08_079_f0321",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 30.1854,
+   "bg_measured_gbs": 5.0698,
+   "hw_fps": 29.6602
+  },
+  {
+   "scene": "TEST08_079_f0321",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 30.1854,
+   "bg_measured_gbs": 5.0679,
+   "hw_fps": 29.741
+  },
+  {
+   "scene": "TEST09_112_f0177",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 1,
+   "first_fps": 30.0265,
+   "bg_measured_gbs": 3.5144,
+   "hw_fps": 29.7671
+  },
+  {
+   "scene": "TEST09_112_f0177",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 2,
+   "first_fps": 30.0265,
+   "bg_measured_gbs": 3.5135,
+   "hw_fps": 29.6804
+  },
+  {
+   "scene": "TEST09_112_f0177",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 3,
+   "first_fps": 30.0265,
+   "bg_measured_gbs": 3.5155,
+   "hw_fps": 30.0791
+  },
+  {
+   "scene": "TEST09_112_f0177",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 4,
+   "first_fps": 30.0265,
+   "bg_measured_gbs": 3.5156,
+   "hw_fps": 29.9546
+  },
+  {
+   "scene": "TEST10_172_f1905",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 1,
+   "first_fps": 29.2479,
+   "bg_measured_gbs": 3.5133,
+   "hw_fps": 29.2216
+  },
+  {
+   "scene": "TEST10_172_f1905",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 2,
+   "first_fps": 29.2479,
+   "bg_measured_gbs": 3.5144,
+   "hw_fps": 29.1713
+  },
+  {
+   "scene": "TEST10_172_f1905",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 3,
+   "first_fps": 29.2479,
+   "bg_measured_gbs": 3.5144,
+   "hw_fps": 29.2732
+  },
+  {
+   "scene": "TEST10_172_f1905",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 4,
+   "first_fps": 29.2479,
+   "bg_measured_gbs": 3.5137,
+   "hw_fps": 29.2978
+  },
+  {
+   "scene": "TEST11_078_f4977",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 30.3681,
+   "bg_measured_gbs": 5.0676,
+   "hw_fps": 30.4836
+  },
+  {
+   "scene": "TEST11_078_f4977",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 30.3681,
+   "bg_measured_gbs": 5.0672,
+   "hw_fps": 30.5841
+  },
+  {
+   "scene": "TEST11_078_f4977",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 30.3681,
+   "bg_measured_gbs": 5.0658,
+   "hw_fps": 29.9907
+  },
+  {
+   "scene": "TEST11_078_f4977",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 30.3681,
+   "bg_measured_gbs": 5.0685,
+   "hw_fps": 30.8525
+  },
+  {
+   "scene": "TEST12_087_f2721",
+   "format": "clfc",
+   "level": "rw_20pct",
+   "rep": 1,
+   "first_fps": 30.2924,
+   "bg_measured_gbs": 3.5129,
+   "hw_fps": 30.0388
+  },
+  {
+   "scene": "TEST12_087_f2721",
+   "format": "clfc",
+   "level": "rw_20pct",
+   "rep": 2,
+   "first_fps": 30.2924,
+   "bg_measured_gbs": 3.5159,
+   "hw_fps": 30.6136
+  },
+  {
+   "scene": "TEST12_087_f2721",
+   "format": "clfc",
+   "level": "rw_20pct",
+   "rep": 3,
+   "first_fps": 30.2924,
+   "bg_measured_gbs": 3.5138,
+   "hw_fps": 30.2133
+  },
+  {
+   "scene": "TEST12_087_f2721",
+   "format": "clfc",
+   "level": "rw_20pct",
+   "rep": 4,
+   "first_fps": 30.2924,
+   "bg_measured_gbs": 3.5151,
+   "hw_fps": 30.4214
+  },
+  {
+   "scene": "TEST13_133_f4593",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 1,
+   "first_fps": 29.6714,
+   "bg_measured_gbs": 3.5179,
+   "hw_fps": 29.841
+  },
+  {
+   "scene": "TEST13_133_f4593",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 2,
+   "first_fps": 29.6714,
+   "bg_measured_gbs": 3.5164,
+   "hw_fps": 30.0332
+  },
+  {
+   "scene": "TEST13_133_f4593",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 3,
+   "first_fps": 29.6714,
+   "bg_measured_gbs": 3.5189,
+   "hw_fps": 29.9732
+  },
+  {
+   "scene": "TEST13_133_f4593",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 4,
+   "first_fps": 29.6714,
+   "bg_measured_gbs": 3.5191,
+   "hw_fps": 29.5785
+  },
+  {
+   "scene": "TEST14_146_f1761",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 29.1316,
+   "bg_measured_gbs": 5.0696,
+   "hw_fps": 29.247
+  },
+  {
+   "scene": "TEST14_146_f1761",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 29.1316,
+   "bg_measured_gbs": 5.0695,
+   "hw_fps": 29.5229
+  },
+  {
+   "scene": "TEST14_146_f1761",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 29.1316,
+   "bg_measured_gbs": 5.0679,
+   "hw_fps": 28.7302
+  },
+  {
+   "scene": "TEST14_146_f1761",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 29.1316,
+   "bg_measured_gbs": 5.0695,
+   "hw_fps": 28.6995
+  },
+  {
+   "scene": "TEST15_148_f0465",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 29.2106,
+   "bg_measured_gbs": 5.0682,
+   "hw_fps": 29.5637
+  },
+  {
+   "scene": "TEST15_148_f0465",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 29.2106,
+   "bg_measured_gbs": 5.0693,
+   "hw_fps": 30.1507
+  },
+  {
+   "scene": "TEST15_148_f0465",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 29.2106,
+   "bg_measured_gbs": 5.0675,
+   "hw_fps": 30.1087
+  },
+  {
+   "scene": "TEST15_148_f0465",
+   "format": "clfc",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 29.2106,
+   "bg_measured_gbs": 5.0681,
+   "hw_fps": 29.9666
+  },
+  {
+   "scene": "BoxingPractice",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 29.241,
+   "bg_measured_gbs": 5.0684,
+   "hw_fps": 29.0907
+  },
+  {
+   "scene": "BoxingPractice",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 29.241,
+   "bg_measured_gbs": 5.0694,
+   "hw_fps": 28.5235
+  },
+  {
+   "scene": "BoxingPractice",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 29.241,
+   "bg_measured_gbs": 5.0693,
+   "hw_fps": 29.1394
+  },
+  {
+   "scene": "BoxingPractice",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 29.241,
+   "bg_measured_gbs": 5.0684,
+   "hw_fps": 28.4906
+  },
+  {
+   "scene": "Crosswalk",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 1,
+   "first_fps": 29.1915,
+   "bg_measured_gbs": 3.5178,
+   "hw_fps": 29.4733
+  },
+  {
+   "scene": "Crosswalk",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 2,
+   "first_fps": 29.1915,
+   "bg_measured_gbs": 3.5156,
+   "hw_fps": 29.2193
+  },
+  {
+   "scene": "Crosswalk",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 3,
+   "first_fps": 29.1915,
+   "bg_measured_gbs": 3.516,
+   "hw_fps": 29.248
+  },
+  {
+   "scene": "Crosswalk",
+   "format": "raw",
+   "level": "rw_20pct",
+   "rep": 4,
+   "first_fps": 29.1915,
+   "bg_measured_gbs": 3.518,
+   "hw_fps": 28.9908
+  },
+  {
+   "scene": "DrivingPOV",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 29.6695,
+   "bg_measured_gbs": 5.0703,
+   "hw_fps": 29.8376
+  },
+  {
+   "scene": "DrivingPOV",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 29.6695,
+   "bg_measured_gbs": 5.0675,
+   "hw_fps": 29.0739
+  },
+  {
+   "scene": "DrivingPOV",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 29.6695,
+   "bg_measured_gbs": 5.0675,
+   "hw_fps": 29.8826
+  },
+  {
+   "scene": "DrivingPOV",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 29.6695,
+   "bg_measured_gbs": 5.069,
+   "hw_fps": 29.3647
+  },
+  {
+   "scene": "RitualDance",
+   "format": "clfc",
+   "level": "rw_10pct",
+   "rep": 1,
+   "first_fps": 30.2931,
+   "bg_measured_gbs": 1.835,
+   "hw_fps": 30.6132
+  },
+  {
+   "scene": "RitualDance",
+   "format": "clfc",
+   "level": "rw_10pct",
+   "rep": 2,
+   "first_fps": 30.2931,
+   "bg_measured_gbs": 1.8348,
+   "hw_fps": 30.3104
+  },
+  {
+   "scene": "RitualDance",
+   "format": "clfc",
+   "level": "rw_10pct",
+   "rep": 3,
+   "first_fps": 30.2931,
+   "bg_measured_gbs": 1.8345,
+   "hw_fps": 30.6229
+  },
+  {
+   "scene": "RitualDance",
+   "format": "clfc",
+   "level": "rw_10pct",
+   "rep": 4,
+   "first_fps": 30.2931,
+   "bg_measured_gbs": 1.8351,
+   "hw_fps": 30.7222
+  },
+  {
+   "scene": "SquareAndTimelapse",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 1,
+   "first_fps": 30.5075,
+   "bg_measured_gbs": 5.0693,
+   "hw_fps": 29.2779
+  },
+  {
+   "scene": "SquareAndTimelapse",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 2,
+   "first_fps": 30.5075,
+   "bg_measured_gbs": 5.0676,
+   "hw_fps": 30.0408
+  },
+  {
+   "scene": "SquareAndTimelapse",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 3,
+   "first_fps": 30.5075,
+   "bg_measured_gbs": 5.0674,
+   "hw_fps": 30.4885
+  },
+  {
+   "scene": "SquareAndTimelapse",
+   "format": "raw",
+   "level": "rw_30pct",
+   "rep": 4,
+   "first_fps": 30.5075,
+   "bg_measured_gbs": 5.0681,
+   "hw_fps": 29.8309
+  }
+ ]
+}

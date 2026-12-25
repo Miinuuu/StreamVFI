@@ -1,0 +1,18 @@
+SCHED 544x1024 spill wk64,wk128,wv128 kcy 17123 ms 57.08 image 9502720 pool_peak 9895936 sec 27
+tasks 17637 ddr.size MiB 164.79 const MiB 0.01
+buffer-level peak MiB 84.91 at 10237 x8.post_norm.t0 | SRAM 20 + = 104.91
+  live 32.5 in refine.conv0.input.r#
+  live 9.5 fixed wk#
+  live 8.52 ddr refine.conv0.int#
+  live 8.5 ddr refine.conv1.int#
+  live 6.56 in coarse.conv0.input.r#
+  live 4.25 ddr x8.b1.res#
+  live 4.25 ddr x8.b1.gelu
+  live 2.13 ddr coarse.conv0.int#
+  live 2.12 ddr x8.in
+  live 2.12 out fused_#
+  live 2.12 ddr coarse.conv1.int#
+  live 1.25 fixed wv#
+  live 1.07 ddr x8.post_norm.int#
+all: [(('ddr', 'x8.int8'), 18.39), (('ddr', 'refine.int8'), 17.02), (('ddr', 'x8.softmax'), 9.0), (('ddr', 'x16.int8'), 8.94), (('ddr', 'x8.gelu'), 8.5), (('fixed', 'wk128.wk128'), 5.0), (('ddr', 'x16.softmax'), 5.0), (('fixed', 'wk64.wk64'), 4.5), (('ddr', 'coarse.int8'), 4.26), (('ddr', 'x8.res1'), 4.25), (('ddr', 'x8.res2'), 4.25), (('ddr', 'x16.gelu'), 4.25), (('out', 'refine.head'), 4.25), (('ddr', 'enc0.int8'), 2.14)]
+atom-level peak MiB 63.88 at 0 enc0.r0 | SRAM 20 + = 83.88

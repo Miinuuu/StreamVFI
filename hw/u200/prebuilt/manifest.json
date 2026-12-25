@@ -1,0 +1,15 @@
+{
+  "format": "streamvfi-u200-image-v1",
+  "file": "StreamVFI.xclbin",
+  "bytes": 69825371,
+  "board": "AMD Alveo U200",
+  "platform": "xilinx_u200_gen3x16_xdma_2_202110_1",
+  "target": "hw",
+  "kernel": "StreamVFI",
+  "instance": "StreamVFI_1",
+  "kernel_clock_mhz": 300,
+  "warp_cache_kib": 144,
+  "warp_cache_policy": "2-way LRU",
+  "toolchain": "Vivado / Vitis 2024.2",
+  "purpose": "Prebuilt 144 KiB 2-way LRU warp-cache Alveo U200 device image for XRT host execution (metadata sanitized)"
+}

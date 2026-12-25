@@ -18,12 +18,12 @@
     },
     {
       "shared_sram_mib": 2,
-      "shared_sram_used_bytes": 2084864,
+      "shared_sram_used_bytes": 1990656,
       "runs": 20,
-      "latency_mean_us": 70291.4,
-      "latency_min_us": 70219.3,
-      "fps_mean": 14.2,
-      "bit_exact_checks": 5345,
+      "latency_mean_us": 58574.6,
+      "latency_min_us": 58515.8,
+      "fps_mean": 17.1,
+      "bit_exact_checks": 5425,
       "failed_checks": 0,
       "note": "Same hardware with the program limited to 2 MiB of the shared SRAM. The remaining intermediate data are stored in DRAM."
     }

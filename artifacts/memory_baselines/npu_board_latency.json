@@ -5,12 +5,27 @@
   "date": "2026-12-26",
   "scope": "network only, without 4K downscaling and warping",
   "internal_grid": "1024x544",
-  "shared_sram_mib": 20,
-  "runs": 20,
-  "latency_mean_us": 43043.5,
-  "latency_min_us": 42927.4,
-  "fps_mean": 23.2,
-  "bit_exact_checks": 5345,
-  "failed_checks": 0,
-  "note": "Same buffer placement as npu_live_memory.txt. The time in the first line of that file is the scheduler estimate; this file holds the board measurement."
+  "configurations": [
+    {
+      "shared_sram_mib": 20,
+      "runs": 20,
+      "latency_mean_us": 43043.5,
+      "latency_min_us": 42927.4,
+      "fps_mean": 23.2,
+      "bit_exact_checks": 5345,
+      "failed_checks": 0,
+      "note": "Same buffer placement as npu_live_memory.txt. The time in the first line of that file is the scheduler estimate; this file holds the board measurement."
+    },
+    {
+      "shared_sram_mib": 2,
+      "shared_sram_used_bytes": 2084864,
+      "runs": 20,
+      "latency_mean_us": 70291.4,
+      "latency_min_us": 70219.3,
+      "fps_mean": 14.2,
+      "bit_exact_checks": 5345,
+      "failed_checks": 0,
+      "note": "Same hardware with the program limited to 2 MiB of the shared SRAM. The remaining intermediate data are stored in DRAM."
+    }
+  ]
 }

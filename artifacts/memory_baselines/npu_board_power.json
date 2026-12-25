@@ -1,0 +1,88 @@
+{
+  "design": "Layer-wise NPU",
+  "platform": "AMD Alveo U200",
+  "clock_mhz": 300,
+  "date": "2026-12-26",
+  "workload": "4K frame stream on the 1024x544 grid; 4K downscaling and warping run on the host CPU",
+  "shared_sram_mib": 20,
+  "summary": {
+    "stream_fps": 20.6,
+    "total_board_power_w": 35.48,
+    "idle_power_w": 29.24,
+    "dynamic_power_w": 6.24
+  },
+  "method": "Board power sensor sampled about once per second. The first two samples of each phase are discarded. Host CPU power is not included.",
+  "note": "The stream uses a different 20 MiB buffer placement from the one in npu_board_latency.json.",
+  "runs": [
+    {
+      "stream_fps": 20.61,
+      "frame_ms": 48.51,
+      "timed_frames": 900,
+      "active_power_w_mean": 35.663,
+      "active_power_w_samples": [
+        36.436,
+        36.017,
+        35.0,
+        36.801,
+        35.152,
+        35.361,
+        34.764,
+        36.188,
+        35.552,
+        35.171,
+        36.113,
+        35.4
+      ],
+      "idle_power_w_mean": 29.246,
+      "idle_power_w_samples": [
+        29.287,
+        29.169,
+        29.092,
+        29.04,
+        29.538,
+        29.246,
+        29.094,
+        29.283,
+        29.196,
+        29.405,
+        29.116,
+        29.48
+      ]
+    },
+    {
+      "stream_fps": 20.62,
+      "frame_ms": 48.49,
+      "timed_frames": 900,
+      "active_power_w_mean": 35.299,
+      "active_power_w_samples": [
+        35.417,
+        34.539,
+        35.975,
+        34.727,
+        35.94,
+        35.92,
+        35.936,
+        34.978,
+        35.137,
+        34.744,
+        35.129,
+        35.147
+      ],
+      "idle_power_w_mean": 29.241,
+      "idle_power_w_samples": [
+        29.277,
+        29.165,
+        29.242,
+        29.048,
+        29.228,
+        29.234,
+        29.223,
+        29.425,
+        29.169,
+        29.314,
+        29.241,
+        29.325
+      ]
+    }
+  ]
+}

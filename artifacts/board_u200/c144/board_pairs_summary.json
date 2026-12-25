@@ -1,5 +1,5 @@
 {
- "note": "Board (Alveo U200, 2-way LRU, CLFC-8x1, 1024x544 grid). 72k & 144k at 300.0 MHz; 288k preliminary 290.7 MHz (to be updated after 300.0 MHz closure).",
+ "note": "Board (Alveo U200, 2-way LRU, CLFC-8x1, 1024x544 grid). All three capacities (72k, 144k, 288k) measured at 300.0 MHz.",
  "capacity": {
   "BBB": {
    "72k": {
@@ -13,7 +13,7 @@
     "amp": 1.073
    },
    "288k": {
-    "step_cycles": 8457442,
+    "step_cycles": 8458563,
     "refill_lines": 2078880,
     "amp": 1.003
    }
@@ -30,8 +30,8 @@
     "amp": 2.624
    },
    "288k": {
-    "step_cycles": 8460007,
-    "refill_lines": 2951384,
+    "step_cycles": 8463200,
+    "refill_lines": 2951392,
     "amp": 1.423
    }
   },
@@ -47,8 +47,8 @@
     "amp": 2.551
    },
    "288k": {
-    "step_cycles": 8460305,
-    "refill_lines": 2902564,
+    "step_cycles": 8461414,
+    "refill_lines": 2902576,
     "amp": 1.4
    }
   },
@@ -64,9 +64,9 @@
     "amp": 4.374
    },
    "288k": {
-    "step_cycles": 14087592,
-    "refill_lines": 5486292,
-    "amp": 2.646
+    "step_cycles": 14579277,
+    "refill_lines": 5503140,
+    "amp": 2.654
    }
   }
  },

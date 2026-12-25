@@ -3,7 +3,7 @@
   "288k": [
    {
     "batch": 1,
-    "total_cycles": 21107751,
+    "total_cycles": 21107896,
     "refill_lines": 2078880,
     "amp": 1.003
    }
@@ -13,8 +13,8 @@
   "288k": [
    {
     "batch": 1,
-    "total_cycles": 21117005,
-    "refill_lines": 2951384,
+    "total_cycles": 21117581,
+    "refill_lines": 2951392,
     "amp": 1.423
    }
   ]
@@ -23,8 +23,8 @@
   "288k": [
    {
     "batch": 1,
-    "total_cycles": 21121415,
-    "refill_lines": 2902564,
+    "total_cycles": 21121583,
+    "refill_lines": 2902576,
     "amp": 1.4
    }
   ]
@@ -33,9 +33,9 @@
   "288k": [
    {
     "batch": 2,
-    "total_cycles": 36301046,
-    "refill_lines": 5486292,
-    "amp": 2.646
+    "total_cycles": 36909410,
+    "refill_lines": 5503140,
+    "amp": 2.654
    }
   ]
  }

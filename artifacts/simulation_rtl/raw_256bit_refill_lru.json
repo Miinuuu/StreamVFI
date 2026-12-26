@@ -1,0 +1,325 @@
+{
+ "note": "Stage-4 RTL simulation of x2_synth_4k.v (2-way LRU, 144 KiB, 4-line bursts, 120-cycle lookahead, 60-cycle DRAM latency, 300 MHz) with Raw RGBX input and the refill path widened from 128 to 256 bits. The wider path is a simulation-only variant; the deployed accelerator uses the 128-bit path. The raw_128bit and clfc_128bit columns are the values recorded in s4_sim_144k_lru.json. The refill_bandwidth_limited_to_4.8GBps section limits the refills of both configurations to 4.8 GB/s of DRAM bandwidth. Stage 4 alone, not the full pipeline.",
+ "date": "2026-12-26",
+ "summary_23_scenes": {
+  "raw_128bit_fps": {
+   "scenes_ge_30fps": 21,
+   "min_fps": 27.6132
+  },
+  "raw_256bit_fps": {
+   "scenes_ge_30fps": 23,
+   "min_fps": 46.91
+  },
+  "clfc_128bit_fps": {
+   "scenes_ge_30fps": 23,
+   "min_fps": 46.8928
+  }
+ },
+ "max_cycle_difference_raw256_vs_clfc128_pct": 0.24,
+ "scenes": {
+  "TEST01_003_f0433": {
+   "raw_128bit_fps": 36.3982,
+   "raw_256bit_fps": 54.6577,
+   "clfc_128bit_fps": 54.6291,
+   "raw_256bit_cycles": 5488709,
+   "clfc_128bit_cycles": 5491575,
+   "raw_256bit_demand_misses": 144
+  },
+  "TEST02_045_f0465": {
+   "raw_128bit_fps": 44.3466,
+   "raw_256bit_fps": 60.5874,
+   "clfc_128bit_fps": 60.5702,
+   "raw_256bit_cycles": 4951523,
+   "clfc_128bit_cycles": 4952931,
+   "raw_256bit_demand_misses": 1
+  },
+  "TEST03_081_f4833": {
+   "raw_128bit_fps": 27.6132,
+   "raw_256bit_fps": 46.91,
+   "clfc_128bit_fps": 46.8928,
+   "raw_256bit_cycles": 6395220,
+   "clfc_128bit_cycles": 6397576,
+   "raw_256bit_demand_misses": 6
+  },
+  "TEST04_140_f3889": {
+   "raw_128bit_fps": 40.0261,
+   "raw_256bit_fps": 61.1713,
+   "clfc_128bit_fps": 61.1325,
+   "raw_256bit_cycles": 4904258,
+   "clfc_128bit_cycles": 4907374,
+   "raw_256bit_demand_misses": 0
+  },
+  "TEST05_158_f0321": {
+   "raw_128bit_fps": 60.6597,
+   "raw_256bit_fps": 66.9181,
+   "clfc_128bit_fps": 66.914,
+   "raw_256bit_cycles": 4483094,
+   "clfc_128bit_cycles": 4483368,
+   "raw_256bit_demand_misses": 0
+  },
+  "TEST06_001_f0273": {
+   "raw_128bit_fps": 61.1693,
+   "raw_256bit_fps": 66.0951,
+   "clfc_128bit_fps": 66.0868,
+   "raw_256bit_cycles": 4538911,
+   "clfc_128bit_cycles": 4539485,
+   "raw_256bit_demand_misses": 0
+  },
+  "TEST07_076_f1889": {
+   "raw_128bit_fps": 53.5267,
+   "raw_256bit_fps": 62.3642,
+   "clfc_128bit_fps": 62.3521,
+   "raw_256bit_cycles": 4810449,
+   "clfc_128bit_cycles": 4811385,
+   "raw_256bit_demand_misses": 75
+  },
+  "TEST08_079_f0321": {
+   "raw_128bit_fps": 61.3949,
+   "raw_256bit_fps": 65.9531,
+   "clfc_128bit_fps": 65.9453,
+   "raw_256bit_cycles": 4548688,
+   "clfc_128bit_cycles": 4549227,
+   "raw_256bit_demand_misses": 0
+  },
+  "TEST09_112_f0177": {
+   "raw_128bit_fps": 49.7402,
+   "raw_256bit_fps": 65.1512,
+   "clfc_128bit_fps": 65.1202,
+   "raw_256bit_cycles": 4604676,
+   "clfc_128bit_cycles": 4606867,
+   "raw_256bit_demand_misses": 5
+  },
+  "TEST10_172_f1905": {
+   "raw_128bit_fps": 48.3768,
+   "raw_256bit_fps": 65.055,
+   "clfc_128bit_fps": 65.0228,
+   "raw_256bit_cycles": 4611480,
+   "clfc_128bit_cycles": 4613769,
+   "raw_256bit_demand_misses": 2
+  },
+  "TEST11_078_f4977": {
+   "raw_128bit_fps": 34.7923,
+   "raw_256bit_fps": 55.353,
+   "clfc_128bit_fps": 55.3251,
+   "raw_256bit_cycles": 5419763,
+   "clfc_128bit_cycles": 5422489,
+   "raw_256bit_demand_misses": 0
+  },
+  "TEST12_087_f2721": {
+   "raw_128bit_fps": 28.3527,
+   "raw_256bit_fps": 48.5584,
+   "clfc_128bit_fps": 48.5344,
+   "raw_256bit_cycles": 6178124,
+   "clfc_128bit_cycles": 6181180,
+   "raw_256bit_demand_misses": 3
+  },
+  "TEST13_133_f4593": {
+   "raw_128bit_fps": 48.8939,
+   "raw_256bit_fps": 63.1726,
+   "clfc_128bit_fps": 63.1511,
+   "raw_256bit_cycles": 4748894,
+   "clfc_128bit_cycles": 4750509,
+   "raw_256bit_demand_misses": 0
+  },
+  "TEST14_146_f1761": {
+   "raw_128bit_fps": 36.8405,
+   "raw_256bit_fps": 55.8908,
+   "clfc_128bit_fps": 55.859,
+   "raw_256bit_cycles": 5367605,
+   "clfc_128bit_cycles": 5370661,
+   "raw_256bit_demand_misses": 0
+  },
+  "TEST15_148_f0465": {
+   "raw_128bit_fps": 35.1669,
+   "raw_256bit_fps": 54.8754,
+   "clfc_128bit_fps": 54.8502,
+   "raw_256bit_cycles": 5466926,
+   "clfc_128bit_cycles": 5469438,
+   "raw_256bit_demand_misses": 2
+  },
+  "Xiph_BoxingPractice": {
+   "raw_128bit_fps": 62.1706,
+   "raw_256bit_fps": 67.2171,
+   "clfc_128bit_fps": 67.2085,
+   "raw_256bit_cycles": 4463151,
+   "clfc_128bit_cycles": 4463723,
+   "raw_256bit_demand_misses": 0
+  },
+  "Xiph_Crosswalk": {
+   "raw_128bit_fps": 48.37,
+   "raw_256bit_fps": 66.168,
+   "clfc_128bit_fps": 66.1366,
+   "raw_256bit_cycles": 4533916,
+   "clfc_128bit_cycles": 4536063,
+   "raw_256bit_demand_misses": 0
+  },
+  "Xiph_DrivingPOV": {
+   "raw_128bit_fps": 65.3601,
+   "raw_256bit_fps": 67.9607,
+   "clfc_128bit_fps": 67.9606,
+   "raw_256bit_cycles": 4414317,
+   "clfc_128bit_cycles": 4414323,
+   "raw_256bit_demand_misses": 0
+  },
+  "Xiph_FoodMarket": {
+   "raw_128bit_fps": 41.0346,
+   "raw_256bit_fps": 59.5497,
+   "clfc_128bit_fps": 59.5144,
+   "raw_256bit_cycles": 5037805,
+   "clfc_128bit_cycles": 5040797,
+   "raw_256bit_demand_misses": 0
+  },
+  "Xiph_FoodMarket2": {
+   "raw_128bit_fps": 45.9336,
+   "raw_256bit_fps": 63.2937,
+   "clfc_128bit_fps": 63.2739,
+   "raw_256bit_cycles": 4739811,
+   "clfc_128bit_cycles": 4741290,
+   "raw_256bit_demand_misses": 0
+  },
+  "Xiph_RitualDance": {
+   "raw_128bit_fps": 31.0835,
+   "raw_256bit_fps": 51.9178,
+   "clfc_128bit_fps": 51.9261,
+   "raw_256bit_cycles": 5778360,
+   "clfc_128bit_cycles": 5777441,
+   "raw_256bit_demand_misses": 1128
+  },
+  "Xiph_RitualDance_p003_005": {
+   "raw_128bit_fps": 15.0261,
+   "raw_256bit_fps": 26.5216,
+   "clfc_128bit_fps": 26.4584,
+   "raw_256bit_cycles": 11311545,
+   "clfc_128bit_cycles": 11338539,
+   "raw_256bit_demand_misses": 10333
+  },
+  "Xiph_SquareAndTimelapse": {
+   "raw_128bit_fps": 62.2983,
+   "raw_256bit_fps": 67.1648,
+   "clfc_128bit_fps": 67.1632,
+   "raw_256bit_cycles": 4466628,
+   "clfc_128bit_cycles": 4466731,
+   "raw_256bit_demand_misses": 0
+  },
+  "Xiph_Tango": {
+   "raw_128bit_fps": 42.2937,
+   "raw_256bit_fps": 64.0563,
+   "clfc_128bit_fps": 64.0173,
+   "raw_256bit_cycles": 4683379,
+   "clfc_128bit_cycles": 4686236,
+   "raw_256bit_demand_misses": 0
+  },
+  "BBB": {
+   "raw_128bit_fps": 64.6075,
+   "raw_256bit_fps": 66.8161,
+   "clfc_128bit_fps": 66.8137,
+   "raw_256bit_cycles": 4489939,
+   "clfc_128bit_cycles": 4490098,
+   "raw_256bit_demand_misses": 0
+  }
+ },
+ "refill_bandwidth_limited_to_4.8GBps": {
+  "TEST01_003_f0433": {
+   "raw_256bit_fps": 36.3997,
+   "clfc_128bit_fps": 54.6291
+  },
+  "TEST02_045_f0465": {
+   "raw_256bit_fps": 44.3491,
+   "clfc_128bit_fps": 60.5702
+  },
+  "TEST03_081_f4833": {
+   "raw_256bit_fps": 27.6133,
+   "clfc_128bit_fps": 46.8928
+  },
+  "TEST04_140_f3889": {
+   "raw_256bit_fps": 40.027,
+   "clfc_128bit_fps": 61.1325
+  },
+  "TEST05_158_f0321": {
+   "raw_256bit_fps": 60.6702,
+   "clfc_128bit_fps": 66.914
+  },
+  "TEST06_001_f0273": {
+   "raw_256bit_fps": 61.1789,
+   "clfc_128bit_fps": 66.0868
+  },
+  "TEST07_076_f1889": {
+   "raw_256bit_fps": 53.53,
+   "clfc_128bit_fps": 62.3521
+  },
+  "TEST08_079_f0321": {
+   "raw_256bit_fps": 61.405,
+   "clfc_128bit_fps": 65.9453
+  },
+  "TEST09_112_f0177": {
+   "raw_256bit_fps": 49.7469,
+   "clfc_128bit_fps": 65.1202
+  },
+  "TEST10_172_f1905": {
+   "raw_256bit_fps": 48.3796,
+   "clfc_128bit_fps": 65.0228
+  },
+  "TEST11_078_f4977": {
+   "raw_256bit_fps": 34.7926,
+   "clfc_128bit_fps": 55.3251
+  },
+  "TEST12_087_f2721": {
+   "raw_256bit_fps": 28.3529,
+   "clfc_128bit_fps": 48.5344
+  },
+  "TEST13_133_f4593": {
+   "raw_256bit_fps": 48.8993,
+   "clfc_128bit_fps": 63.1511
+  },
+  "TEST14_146_f1761": {
+   "raw_256bit_fps": 36.8412,
+   "clfc_128bit_fps": 55.859
+  },
+  "TEST15_148_f0465": {
+   "raw_256bit_fps": 35.1677,
+   "clfc_128bit_fps": 54.8502
+  },
+  "Xiph_BoxingPractice": {
+   "raw_256bit_fps": 62.1789,
+   "clfc_128bit_fps": 67.2085
+  },
+  "Xiph_Crosswalk": {
+   "raw_256bit_fps": 48.3722,
+   "clfc_128bit_fps": 66.1366
+  },
+  "Xiph_DrivingPOV": {
+   "raw_256bit_fps": 65.3715,
+   "clfc_128bit_fps": 67.9606
+  },
+  "Xiph_FoodMarket": {
+   "raw_256bit_fps": 41.0348,
+   "clfc_128bit_fps": 59.5144
+  },
+  "Xiph_FoodMarket2": {
+   "raw_256bit_fps": 45.9344,
+   "clfc_128bit_fps": 63.2739
+  },
+  "Xiph_RitualDance": {
+   "raw_256bit_fps": 31.0853,
+   "clfc_128bit_fps": 51.9261
+  },
+  "Xiph_SquareAndTimelapse": {
+   "raw_256bit_fps": 62.3065,
+   "clfc_128bit_fps": 67.1632
+  },
+  "Xiph_Tango": {
+   "raw_256bit_fps": 42.2943,
+   "clfc_128bit_fps": 64.0173
+  }
+ },
+ "summary_23_scenes_limited_to_4.8GBps": {
+  "raw_256bit": {
+   "scenes_ge_30fps": 21,
+   "min_fps": 27.6133
+  },
+  "clfc_128bit": {
+   "scenes_ge_30fps": 23,
+   "min_fps": 46.8928
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "rr_b2_pf120_s512", "clfc_en": 1, "ddr_lat_cy": 60, "w_h": 512, "h_h": 272,
+  "cfg_step_x_q16": 8738, "cfg_step_y_q16": 8252, "cfg_sx_q14": 122880, "cfg_sy_q14": 130108,
+  "done": 1, "cyc": 12896312, "fps_300mhz": 23.2625, "wall_sec": 98.71,
+  "reqs": 2420337, "reqs_by_lines_m1": [0, 0, 0, 2420337], "lines_req": 9681348, "beats": 9681348, "rsp_beats": 9681348,
+  "hits": 8294400, "misses": 9681348, "bytes_fetched": 154901568, "ref_frames_bytes": 33177600, "amp": 4.66886,
+  "flow_in": 139264, "out_pairs": 4147200, "out_fnv64": "a210ed0e6680149b",
+  "refs": {
+  }
+}

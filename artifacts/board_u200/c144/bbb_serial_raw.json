@@ -1,0 +1,61 @@
+{
+  "hr_w": 3840, "hr_h": 2160,
+  "lr_w": 1024, "lr_h": 544,
+  "clfc_enabled": false,
+  "ddr_bank_m00_m02": 1,
+  "ddr_bank_m01": 1,
+  "clock_mhz": 300.0000,
+  "capabilities": "0x0002001f",
+  "config_records": 679952,
+  "config_cycles": 13262218,
+  "warmup_cycles": 7396002,
+  "interpolated_frames": 60,
+  "host_clfc_encode_ms_per_frame": 0.0000,
+  "isolated": {
+    "min_cycles": 21079050,
+    "p50_cycles": 21079942,
+    "avg_cycles": 21148977.1167,
+    "p95_cycles": 21756292,
+    "max_cycles": 22502399,
+    "avg_hw_ms": 70.4966,
+    "avg_wall_ms": 70.5315,
+    "hw_fps_avg": 14.1851,
+    "hw_fps_min": 13.3319,
+    "output_video_fps_2x": 28.3702
+  },
+  "streaming_overlapped": {
+    "total_sec": 4.2456,
+    "interp_fps": 14.1322,
+    "output_video_fps_2x": 28.2645,
+    "ms_per_interp_frame": 70.7602
+  },
+  "fmr": {
+    "total_writes": 272982,
+    "total_skips": 771498,
+    "skip_rate_pct": 73.8643
+  },
+  "spatial_cache": {
+    "avg_hits_per_frame": 8294400.0000,
+    "avg_line_fills_per_frame": 2201219.8667,
+    "ideal_dual_frame_lines": 2073600.0000,
+    "miss_amplification_x": 1.0615
+  },
+  "dram_bandwidth": {
+    "bytes_per_frame_mb": 137.9843,
+    "bw_gbs_at_hw_fps": 1.9573,
+    "bw_gbs_at_60fps": 8.2791,
+    "ddr4_1ch_util_pct_at_hw_fps": 11.6507,
+    "breakdown_mb_per_frame": {
+      "m00_in_rd": 33.1776,
+      "m01_fmr_rd_wr": 0.7026,
+      "m01_luma_reuse": 0.4874,
+      "m02_cache_rd": 70.4390,
+      "m02_out_wr": 33.1776
+    }
+  },
+  "sustained_load": {
+    "frames": 0,
+    "elapsed_sec": 0.0000,
+    "sustained_hw_fps": 0.0000
+  }
+}

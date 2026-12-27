@@ -1,0 +1,23 @@
+{
+  "design": "Layer-wise NPU",
+  "platform": "AMD Alveo U200",
+  "clock_mhz": 300,
+  "date": "2026-12-27",
+  "tool": "Vivado 2024.2, routed design",
+  "scope": "accelerator kernel, without the platform shell",
+  "lut": 134044,
+  "register": 151041,
+  "bram36": 460,
+  "uram": 640,
+  "dsp": 1130,
+  "total_sram": {
+    "definition": "Shared SRAM limit plus all BRAM at 4.5 KiB per BRAM36",
+    "bram_mib": 2.02,
+    "by_shared_sram_mib": {
+      "20": 22.0,
+      "1": 3.0,
+      "0": 2.0
+    }
+  },
+  "note": "The 640 URAMs form the 20 MiB shared SRAM. The BRAMs are buffers inside the engines and are not part of the 20 MiB. DSP: 1,137 in the routed design minus 7 in the platform."
+}

@@ -1,0 +1,44 @@
+{
+ "note": "Board (Alveo U200, BF16 build at 300 MHz, 144 KiB 2-way LRU, CLFC-8x1, 1024x544 grid)",
+ "capacity": {
+  "BBB": {
+   "144k": {
+    "step_cycles": 8537939,
+    "refill_lines": 2219936,
+    "amp": 1.071
+   }
+  },
+  "TEST03": {
+   "144k": {
+    "step_cycles": 8569471,
+    "refill_lines": 5433460,
+    "amp": 2.62
+   }
+  },
+  "TEST12": {
+   "144k": {
+    "step_cycles": 8566292,
+    "refill_lines": 5101292,
+    "amp": 2.46
+   }
+  },
+  "RitualDance12": {
+   "144k": {
+    "step_cycles": 15389419,
+    "refill_lines": 9377764,
+    "amp": 4.522
+   }
+  }
+ },
+ "bbb_stage_cycles_144k": {
+  "note": "S1: first step of a batch. S2: second step, while Stage 1 runs on the next frame. S34: mean of one-frame batch total minus S1 and S2.",
+  "S1": 7396365,
+  "S2": 8529073,
+  "one_frame_total": [
+   22829508,
+   22829590,
+   22829648
+  ],
+  "S34": 6904144
+ }
+}

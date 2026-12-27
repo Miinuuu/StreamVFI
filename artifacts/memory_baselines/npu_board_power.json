@@ -1,0 +1,45 @@
+{
+  "design": "Layer-wise NPU",
+  "platform": "AMD Alveo U200",
+  "clock_mhz": 300,
+  "date": "2026-12-27",
+  "workload": "4K frame stream on the 1024x544 grid; 4K downscaling and warping run on the host CPU",
+  "method": "Board power sensor, 12 samples per configuration at about one per second after a 14 s warm-up. Host CPU power is not included.",
+  "idle_power_w": {
+    "samples": 12,
+    "median": 29.51,
+    "mean": 29.52,
+    "min": 29.34,
+    "max": 29.85
+  },
+  "note": "The 20 MiB stream uses a different buffer placement from the one in npu_board_latency.json.",
+  "configurations": [
+    {
+      "shared_sram_mib": 20,
+      "shared_sram_used_mib": 19.74,
+      "stream_fps": 22.3,
+      "total_board_power_w_median": 36.23,
+      "total_board_power_w_mean": 36.1,
+      "energy_per_frame_j_median": 1.625,
+      "energy_per_frame_j_mean": 1.619
+    },
+    {
+      "shared_sram_mib": 1,
+      "shared_sram_used_mib": 1.0,
+      "stream_fps": 12.71,
+      "total_board_power_w_median": 34.67,
+      "total_board_power_w_mean": 34.64,
+      "energy_per_frame_j_median": 2.728,
+      "energy_per_frame_j_mean": 2.726
+    },
+    {
+      "shared_sram_mib": 0,
+      "shared_sram_used_mib": 0.0,
+      "stream_fps": 11.69,
+      "total_board_power_w_median": 34.78,
+      "total_board_power_w_mean": 34.83,
+      "energy_per_frame_j_median": 2.975,
+      "energy_per_frame_j_mean": 2.98
+    }
+  ]
+}

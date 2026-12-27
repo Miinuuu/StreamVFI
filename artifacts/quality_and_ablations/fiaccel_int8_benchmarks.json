@@ -1,0 +1,54 @@
+{
+  "model": "FIACCEL, 0.19M parameters, INT8",
+  "training": "Vimeo-90K and X4K1000FPS",
+  "date": "2026-12-27",
+  "note": "FIACCEL row of Table IV. Xiph_4K is the 2048x1080 center crop.",
+  "benchmarks": {
+    "Vimeo90K": {
+      "count": 3782,
+      "psnr": 32.5131,
+      "ssim": 0.9562
+    },
+    "UCF101": {
+      "count": 379,
+      "psnr": 34.6523,
+      "ssim": 0.9655
+    },
+    "Xiph_2K": {
+      "psnr": 33.4743,
+      "ssim": 0.9137,
+      "scenes": 8
+    },
+    "Xiph_4K": {
+      "psnr": 31.601,
+      "ssim": 0.866,
+      "scenes": 8
+    },
+    "Middlebury": {
+      "count": 12,
+      "ie": 2.8421,
+      "psnr": 33.4236,
+      "ssim": 0.9624
+    },
+    "SNU_FILM_easy": {
+      "count": 310,
+      "psnr": 38.4175,
+      "ssim": 0.9874
+    },
+    "SNU_FILM_medium": {
+      "count": 310,
+      "psnr": 33.7544,
+      "ssim": 0.97
+    },
+    "SNU_FILM_hard": {
+      "count": 310,
+      "psnr": 28.2551,
+      "ssim": 0.912
+    },
+    "SNU_FILM_extreme": {
+      "count": 310,
+      "psnr": 23.4146,
+      "ssim": 0.8249
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "PSNR loss of the deployed hardware-aware QAT model relative to the dynamic-scale QAT model (Sec. IV-D). CLFC-8x1 on the input and output frames in both models.",
+  "protocol": {
+    "XTest_4K": "Original 4096x2160 frames without cropping, 15 scenes, one pair per scene (inputs 0000 and 0032, ground truth 0016), 1024x544 grid, mean of the PSNR of each pair",
+    "Vimeo90K": "3,782 test triplets"
+  },
+  "XTest_4K_4096x2160": {
+    "dynamic_scale_qat_psnr": 28.7166,
+    "deployed_bf16_psnr": 28.4723,
+    "loss_db": 0.2443
+  },
+  "Vimeo90K": {
+    "dynamic_scale_qat_psnr": 33.942,
+    "deployed_bf16_psnr": 33.8333,
+    "loss_db": 0.1087
+  },
+  "deployed_source": "manuscript_gpu_metrics_bf16.json: pro6000_4k_bf16_vs_fp32.xtest_4k and table4_deployed_clfc_bf16.Vimeo90K",
+  "dynamic_scale_qat_xtest4k_per_scene_psnr": {
+    "TEST01_003_f0433": 18.8776,
+    "TEST02_045_f0465": 42.0112,
+    "TEST03_081_f4833": 22.9927,
+    "TEST04_140_f3889": 25.5375,
+    "TEST05_158_f0321": 29.4728,
+    "TEST06_001_f0273": 37.0928,
+    "TEST07_076_f1889": 34.6729,
+    "TEST08_079_f0321": 33.5867,
+    "TEST09_112_f0177": 32.3605,
+    "TEST10_172_f1905": 32.642,
+    "TEST11_078_f4977": 24.8897,
+    "TEST12_087_f2721": 21.2883,
+    "TEST13_133_f4593": 30.3071,
+    "TEST14_146_f1761": 22.992,
+    "TEST15_148_f0465": 22.0253
+  }
+}

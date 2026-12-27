@@ -1,0 +1,43 @@
+{
+  "design": "Layer-wise NPU",
+  "platform": "AMD Alveo U200",
+  "clock_mhz": 300,
+  "date": "2026-12-27",
+  "scope": "network only, without 4K downscaling and warping",
+  "internal_grid": "1024x544",
+  "configurations": [
+    {
+      "shared_sram_mib": 20,
+      "shared_sram_used_mib": 18.63,
+      "runs": 20,
+      "latency_mean_ms": 43.03,
+      "latency_min_ms": 42.92,
+      "fps_mean": 23.2,
+      "bit_exact_checks": 5345,
+      "failed_checks": 0,
+      "note": "Full shared SRAM."
+    },
+    {
+      "shared_sram_mib": 1,
+      "shared_sram_used_mib": 1.0,
+      "runs": 20,
+      "latency_mean_ms": 73.38,
+      "latency_min_ms": 73.34,
+      "fps_mean": 13.6,
+      "bit_exact_checks": 5425,
+      "failed_checks": 0,
+      "note": "Same hardware with the program limited to 1 MiB of the shared SRAM. The remaining intermediate data are stored in DRAM."
+    },
+    {
+      "shared_sram_mib": 0,
+      "shared_sram_used_mib": 0.0,
+      "runs": 20,
+      "latency_mean_ms": 79.84,
+      "latency_min_ms": 79.8,
+      "fps_mean": 12.5,
+      "bit_exact_checks": 5425,
+      "failed_checks": 0,
+      "note": "Same hardware without the shared SRAM. Only the 2.0 MiB of BRAM inside the engines is used, and the remaining intermediate data are stored in DRAM."
+    }
+  ]
+}

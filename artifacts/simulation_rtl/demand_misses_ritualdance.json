@@ -1,0 +1,6 @@
+{
+ "note": "Demand misses of the RitualDance pair 003-005 (Stage-4 RTL simulation, 4-line bursts, 120-cycle lookahead), counted on dem_issue_fire",
+ "lru_144k": 14135,
+ "lru_288k": 42925,
+ "round_robin_144k": 21464
+}

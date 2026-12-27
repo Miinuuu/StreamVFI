@@ -1,0 +1,10 @@
+{
+  "tag": "rr_b2_pf200_s512", "clfc_en": 1, "ddr_lat_cy": 60, "w_h": 512, "h_h": 272,
+  "cfg_step_x_q16": 8738, "cfg_step_y_q16": 8252, "cfg_sx_q14": 122880, "cfg_sy_q14": 130108,
+  "done": 1, "cyc": 9450164, "fps_300mhz": 31.7455, "wall_sec": 48.14,
+  "reqs": 599789, "reqs_by_lines_m1": [0, 0, 0, 599789], "lines_req": 2399156, "beats": 2399156, "rsp_beats": 2399156,
+  "hits": 8294400, "misses": 2399156, "bytes_fetched": 38386496, "ref_frames_bytes": 33177600, "amp": 1.15700,
+  "flow_in": 139264, "out_pairs": 4147200, "out_fnv64": "f09a29f20e8f5dd4",
+  "refs": {
+  }
+}

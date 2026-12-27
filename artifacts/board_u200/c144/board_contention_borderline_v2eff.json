@@ -1,0 +1,371 @@
+{
+  "xclbin": "StreamVFI.xclbin",
+  "rule": "five-run mean within 0.1 fps of 30",
+  "extra_runs_per_point": 20,
+  "bbb_clfc_fps": [
+    34.1819,
+    34.181
+  ],
+  "runs": [
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 1,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5161,
+      "hw_fps": 29.9581
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 2,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5179,
+      "hw_fps": 29.9122
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 3,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5185,
+      "hw_fps": 30.0369
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 4,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5157,
+      "hw_fps": 30.0447
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 5,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5163,
+      "hw_fps": 30.0048
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 6,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5186,
+      "hw_fps": 29.9446
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 7,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.519,
+      "hw_fps": 29.9521
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 8,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5179,
+      "hw_fps": 30.0231
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 9,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5181,
+      "hw_fps": 29.9182
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 10,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5165,
+      "hw_fps": 29.9891
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 11,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5163,
+      "hw_fps": 30.05
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 12,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5158,
+      "hw_fps": 30.0091
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 13,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5161,
+      "hw_fps": 30.0612
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 14,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5156,
+      "hw_fps": 30.0302
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 15,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5165,
+      "hw_fps": 29.9978
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 16,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5158,
+      "hw_fps": 30.023
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 17,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5157,
+      "hw_fps": 30.0137
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 18,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5185,
+      "hw_fps": 30.0872
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 19,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5186,
+      "hw_fps": 30.0426
+    },
+    {
+      "scene": "TEST03_081_f4833",
+      "format": "clfc",
+      "level": "rw_20pct",
+      "rep": 20,
+      "first_fps": 29.971,
+      "bg_measured_gbs": 3.5154,
+      "hw_fps": 29.9846
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 1,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8342,
+      "hw_fps": 29.9541
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 2,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8341,
+      "hw_fps": 29.9353
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 3,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8351,
+      "hw_fps": 30.3329
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 4,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8346,
+      "hw_fps": 29.9606
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 5,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8349,
+      "hw_fps": 29.9133
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 6,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8344,
+      "hw_fps": 30.3217
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 7,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8348,
+      "hw_fps": 29.9475
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 8,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.835,
+      "hw_fps": 30.3738
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 9,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8347,
+      "hw_fps": 30.3349
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 10,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8348,
+      "hw_fps": 30.3098
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 11,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8343,
+      "hw_fps": 30.2839
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 12,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8348,
+      "hw_fps": 29.9473
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 13,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8345,
+      "hw_fps": 29.9596
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 14,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.834,
+      "hw_fps": 29.9176
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 15,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8349,
+      "hw_fps": 29.9493
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 16,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8344,
+      "hw_fps": 29.9571
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 17,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8342,
+      "hw_fps": 30.2307
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 18,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8349,
+      "hw_fps": 29.9485
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 19,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8349,
+      "hw_fps": 29.9477
+    },
+    {
+      "scene": "RitualDance",
+      "format": "clfc",
+      "level": "rw_10pct",
+      "rep": 20,
+      "first_fps": 30.3963,
+      "bg_measured_gbs": 1.8348,
+      "hw_fps": 29.9647
+    }
+  ]
+}

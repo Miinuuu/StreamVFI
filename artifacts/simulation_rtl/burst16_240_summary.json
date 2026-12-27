@@ -1,0 +1,9 @@
+{
+ "note": "One frame pair per scene, Stage-4 RTL simulation, 144 KiB 2-way LRU",
+ "scenes": 23,
+ "refill_ratio_16line240_vs_4line120": 1.9757935047336124,
+ "ge30_4line120": 23,
+ "min_fps_4line120": 47.0042,
+ "ge30_16line240": 16,
+ "mean_of_ratios": 1.868176329815049
+}

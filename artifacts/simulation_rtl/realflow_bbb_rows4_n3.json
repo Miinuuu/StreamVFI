@@ -1,0 +1,22 @@
+{
+  "hr_w": 3840, "hr_h": 2160, "lr_w": 1024, "lr_h": 544,
+  "clfc_en": 1, "n_batch": 3, "n_frames": 4,
+  "stimulus": "real",
+  "cfg": "hw/export_x2/config_x2_exact.bin", "config_records": 679952,
+  "ar_lat": 40, "b_lat": 8,
+  "config_cycles": 9179403,
+  "warmup_cycles": 7395933, "warmup_fmr_writes": 17408, "warmup_fmr_skips": 0,
+  "batch_total_cycles": 39872710,
+  "batch_bytes": {"m0_rd": 49766496, "m1_rd": 59119104, "m1_wr": 29508736, "m2_rd": 199696384, "m2_wr": 49766400},
+  "batch_fmr_writes": 18020, "batch_fmr_skips": 34204,
+  "last_frame_hits": 8294400, "last_frame_misses": 4306504,
+  "pairs": [[0, 1], [1, 2], [2, 3]],
+  "steps": [
+    {"phase": "warm", "idx": 0, "s1": 1, "s2": 0, "s3": 0, "run_cycles": 7395881, "period_cycles": 16575671, "m0_rd": 16588800, "m1_rd": 0, "m1_wr": 731136, "m2_rd": 0, "m2_wr": 0, "m2_rd_bursts": 0, "fmr_writes": 17408, "fmr_skips": 0, "hits": 0, "misses": 0, "t_input": 7266189, "t_fmr": 0, "t_s2ing": 1, "t_s2cmp": 0, "t_s2emit": 0, "t_warp": 0, "t_output": 0, "flow_fire": 0, "flow_s4_stall": 0, "flow_s3_idle": 7395881, "t_flow_first": 0, "t_flow_last": 0, "t_out_first": 0, "t_out_last": 0},
+    {"phase": "batch", "idx": 0, "s1": 1, "s2": 0, "s3": 0, "run_cycles": 7395913, "period_cycles": 7396486, "m0_rd": 16588800, "m1_rd": 622656, "m1_wr": 1464128, "m2_rd": 0, "m2_wr": 0, "m2_rd_bursts": 0, "fmr_writes": 5498, "fmr_skips": 11910, "hits": 0, "misses": 0, "t_input": 7266189, "t_fmr": 7395854, "t_s2ing": 0, "t_s2cmp": 0, "t_s2emit": 0, "t_warp": 0, "t_output": 0, "flow_fire": 0, "flow_s4_stall": 0, "flow_s3_idle": 7395913, "t_flow_first": 0, "t_flow_last": 0, "t_out_first": 0, "t_out_last": 0},
+    {"phase": "batch", "idx": 1, "s1": 1, "s2": 1, "s3": 0, "run_cycles": 8522480, "period_cycles": 8522532, "m0_rd": 16588800, "m1_rd": 17687040, "m1_wr": 9865376, "m2_rd": 0, "m2_wr": 0, "m2_rd_bursts": 0, "fmr_writes": 6917, "fmr_skips": 10491, "hits": 0, "misses": 0, "t_input": 7266189, "t_fmr": 7395933, "t_s2ing": 7395962, "t_s2cmp": 0, "t_s2emit": 0, "t_warp": 0, "t_output": 0, "flow_fire": 0, "flow_s4_stall": 0, "flow_s3_idle": 8522480, "t_flow_first": 0, "t_flow_last": 0, "t_out_first": 0, "t_out_last": 0},
+    {"phase": "batch", "idx": 2, "s1": 1, "s2": 1, "s3": 1, "run_cycles": 8524690, "period_cycles": 8524742, "m0_rd": 16588800, "m1_rd": 19706368, "m1_wr": 9823392, "m2_rd": 64029120, "m2_wr": 16588800, "m2_rd_bursts": 1000455, "fmr_writes": 5605, "fmr_skips": 11803, "hits": 8294400, "misses": 4001820, "t_input": 7266189, "t_fmr": 7395854, "t_s2ing": 7395914, "t_s2cmp": 0, "t_s2emit": 6691694, "t_warp": 6913369, "t_output": 6913470, "flow_fire": 139264, "flow_s4_stall": 0, "flow_s3_idle": 8385426, "t_flow_first": 195354, "t_flow_last": 6884314, "t_out_first": 244966, "t_out_last": 6913458},
+    {"phase": "batch", "idx": 3, "s1": 0, "s2": 1, "s3": 1, "run_cycles": 8522600, "period_cycles": 8522602, "m0_rd": 0, "m1_rd": 19149312, "m1_wr": 8355840, "m2_rd": 66763200, "m2_wr": 16588800, "m2_rd_bursts": 1043175, "fmr_writes": 0, "fmr_skips": 0, "hits": 8294400, "misses": 4172700, "t_input": 0, "t_fmr": 0, "t_s2ing": 0, "t_s2cmp": 0, "t_s2emit": 6691741, "t_warp": 2, "t_output": 6913501, "flow_fire": 139264, "flow_s4_stall": 0, "flow_s3_idle": 8383336, "t_flow_first": 195354, "t_flow_last": 6884314, "t_out_first": 244966, "t_out_last": 6913489},
+    {"phase": "batch", "idx": 4, "s1": 0, "s2": 0, "s3": 1, "run_cycles": 6906867, "period_cycles": 6906869, "m0_rd": 0, "m1_rd": 1953728, "m1_wr": 0, "m2_rd": 68904064, "m2_wr": 16588800, "m2_rd_bursts": 1076626, "fmr_writes": 0, "fmr_skips": 0, "hits": 8294400, "misses": 4306504, "t_input": 0, "t_fmr": 0, "t_s2ing": 0, "t_s2cmp": 0, "t_s2emit": 6686598, "t_warp": 2, "t_output": 0, "flow_fire": 139264, "flow_s4_stall": 0, "flow_s3_idle": 6767603, "t_flow_first": 190211, "t_flow_last": 6879171, "t_out_first": 239823, "t_out_last": 6906856}
+  ]
+}

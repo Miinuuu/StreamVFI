@@ -1,0 +1,35 @@
+{
+  "mode": "mode2_3stage_pipelined",
+  "hr_w": 3840, "hr_h": 2160,
+  "lr_w": 1024, "lr_h": 544,
+  "clfc_enabled": true,
+  "clock_mhz": 300.0000,
+  "capabilities": "0x0002001f",
+  "config_records": 679952,
+  "config_cycles": 13262293,
+  "batch_frames": 60,
+  "host_clfc_encode_ms_per_frame": 75.7313,
+  "mode2_batch": {
+    "total_cycles": 526601799,
+    "avg_cycles_per_frame": 8776696.6500,
+    "avg_hw_ms": 29.2557,
+    "wall_sec": 1.7554,
+    "hw_fps": 34.1814,
+    "wall_fps": 34.1804,
+    "output_video_fps_2x": 68.3629
+  },
+  "fmr": {
+    "writes": 274023,
+    "skips": 770457,
+    "skip_rate_pct": 73.7646
+  },
+  "last_frame_spatial_cache": {
+    "hits": 8294400,
+    "misses": 2181588
+  },
+  "sustained_load": {
+    "frames": 0,
+    "elapsed_sec": 0.0000,
+    "sustained_wall_fps": 0.0000
+  }
+}

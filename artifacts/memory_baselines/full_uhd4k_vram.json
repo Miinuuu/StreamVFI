@@ -1,0 +1,100 @@
+{
+ "resolution": [
+  2160,
+  3840
+ ],
+ "precision": "bf16 autocast",
+ "definition": "peak - weights - two input frames - one output frame, first call in a fresh process after cuBLAS workspace allocation, 4K flow and mask included",
+ "models": {
+  "streamvfi_544": {
+   "params_m": 0.6647,
+   "calls_mib": [
+    853.52,
+    787.24
+   ],
+   "blas_workspace_mib": 32.0,
+   "output_dtype": "torch.float32",
+   "inputs_mib": 189.84,
+   "output_mib": 94.92,
+   "kept_after_first_call_mib": 67.22,
+   "intermediate_mib": 853.52,
+   "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+   "torch": "2.13.0+cu130"
+  },
+  "streamvfi_576": {
+   "params_m": 0.6647,
+   "calls_mib": [
+    855.58,
+    788.37
+   ],
+   "blas_workspace_mib": 32.0,
+   "output_dtype": "torch.float32",
+   "inputs_mib": 189.84,
+   "output_mib": 94.92,
+   "kept_after_first_call_mib": 67.28,
+   "intermediate_mib": 855.58,
+   "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+   "torch": "2.13.0+cu130"
+  },
+  "fiaccel_544": {
+   "params_m": 0.1942,
+   "calls_mib": [
+    650.71,
+    650.71
+   ],
+   "blas_workspace_mib": 32.0,
+   "output_dtype": "torch.float32",
+   "inputs_mib": 189.84,
+   "output_mib": 94.92,
+   "kept_after_first_call_mib": 0.0,
+   "intermediate_mib": 650.71,
+   "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+   "torch": "2.13.0+cu130"
+  },
+  "fiaccel_576": {
+   "params_m": 0.1942,
+   "calls_mib": [
+    650.78,
+    650.78
+   ],
+   "blas_workspace_mib": 32.0,
+   "output_dtype": "torch.float32",
+   "inputs_mib": 189.84,
+   "output_mib": 94.92,
+   "kept_after_first_call_mib": 0.0,
+   "intermediate_mib": 650.78,
+   "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+   "torch": "2.13.0+cu130"
+  },
+  "ema_vfi_025": {
+   "params_m": 65.6624,
+   "calls_mib": [
+    13384.23,
+    13295.9
+   ],
+   "blas_workspace_mib": 32.0,
+   "output_dtype": "torch.float32",
+   "inputs_mib": 189.84,
+   "output_mib": 94.92,
+   "kept_after_first_call_mib": 87.89,
+   "intermediate_mib": 13384.23,
+   "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+   "torch": "2.13.0+cu130"
+  },
+  "ema_vfi_small_025": {
+   "params_m": 14.4898,
+   "calls_mib": [
+    7649.46,
+    7560.85
+   ],
+   "blas_workspace_mib": 32.0,
+   "output_dtype": "torch.float32",
+   "inputs_mib": 189.84,
+   "output_mib": 94.92,
+   "kept_after_first_call_mib": 88.19,
+   "intermediate_mib": 7649.46,
+   "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+   "torch": "2.13.0+cu130"
+  }
+ }
+}

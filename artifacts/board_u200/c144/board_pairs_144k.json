@@ -1,0 +1,54 @@
+{
+ "BBB": {
+  "144k": [
+   {
+    "batch": 1,
+    "total_cycles": 22829508,
+    "refill_lines": 2219936,
+    "amp": 1.071
+   },
+   {
+    "batch": 1,
+    "total_cycles": 22829590,
+    "refill_lines": 2219932,
+    "amp": 1.071
+   },
+   {
+    "batch": 1,
+    "total_cycles": 22829648,
+    "refill_lines": 2219932,
+    "amp": 1.071
+   }
+  ]
+ },
+ "TEST03": {
+  "144k": [
+   {
+    "batch": 1,
+    "total_cycles": 23228641,
+    "refill_lines": 5433460,
+    "amp": 2.62
+   }
+  ]
+ },
+ "TEST12": {
+  "144k": [
+   {
+    "batch": 1,
+    "total_cycles": 23092180,
+    "refill_lines": 5101292,
+    "amp": 2.46
+   }
+  ]
+ },
+ "RitualDance12": {
+  "144k": [
+   {
+    "batch": 2,
+    "total_cycles": 39206111,
+    "refill_lines": 9377764,
+    "amp": 4.522
+   }
+  ]
+ }
+}

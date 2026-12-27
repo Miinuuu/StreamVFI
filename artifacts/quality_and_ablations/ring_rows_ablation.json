@@ -1,0 +1,243 @@
+{
+ "note": "bfloat16 model, CLFC-8x1 in and out, changed at inference only. From manuscript_gpu_metrics_bf16.json (fig6b_luma_ring_bf16). by_ry 62 (128 rows) is copied from by_ry 0 (unlimited): no displacement of the 1,027 pairs exceeds 30 rows, so neither clamps a reference.",
+ "XTest_4K_UHD": {
+  "n": 15,
+  "max_dy": 19.17,
+  "pairs_max_gt14": 2,
+  "pairs_max_gt30": 0,
+  "px_gt14_pct": 0.3432,
+  "px_gt30_pct": 0.0,
+  "mean_f32_ry30": 28.3814,
+  "by_ry": {
+   "0": {
+    "ring_rows": null,
+    "mean": 28.3814,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "TEST01_003_f0433",
+    "pairs_lt_m0p1": 0
+   },
+   "30": {
+    "ring_rows": 64,
+    "mean": 28.3814,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "TEST01_003_f0433",
+    "pairs_lt_m0p1": 0
+   },
+   "14": {
+    "ring_rows": 32,
+    "mean": 28.3815,
+    "delta": 0.0001,
+    "worst": 0.0,
+    "worst_id": "TEST02_045_f0465",
+    "pairs_lt_m0p1": 0
+   },
+   "16": {
+    "ring_rows": 36,
+    "mean": 28.3815,
+    "delta": 0.0001,
+    "worst": 0.0,
+    "worst_id": "TEST02_045_f0465",
+    "pairs_lt_m0p1": 0
+   },
+   "6": {
+    "ring_rows": 16,
+    "mean": 28.2665,
+    "delta": -0.1148,
+    "worst": -0.9345,
+    "worst_id": "TEST14_146_f1761",
+    "pairs_lt_m0p1": 2
+   },
+   "62": {
+    "ring_rows": 128,
+    "mean": 28.3814,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "TEST01_003_f0433",
+    "pairs_lt_m0p1": 0
+   }
+  },
+  "sec": 7.5
+ },
+ "SNU_FILM_Extreme": {
+  "n": 310,
+  "max_dy": 29.44,
+  "pairs_max_gt14": 88,
+  "pairs_max_gt30": 0,
+  "px_gt14_pct": 1.0521,
+  "px_gt30_pct": 0.0,
+  "mean_f32_ry30": 24.5726,
+  "by_ry": {
+   "0": {
+    "ring_rows": null,
+    "mean": 24.5726,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "/GOPRO_test_/GOPR0384_11_00/000017.png",
+    "pairs_lt_m0p1": 0
+   },
+   "30": {
+    "ring_rows": 64,
+    "mean": 24.5726,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "/GOPRO_test_/GOPR0384_11_00/000017.png",
+    "pairs_lt_m0p1": 0
+   },
+   "14": {
+    "ring_rows": 32,
+    "mean": 24.5667,
+    "delta": -0.0059,
+    "worst": -0.4057,
+    "worst_id": "/YouTube_test/0013/00245.png",
+    "pairs_lt_m0p1": 6
+   },
+   "16": {
+    "ring_rows": 36,
+    "mean": 24.5682,
+    "delta": -0.0043,
+    "worst": -0.4055,
+    "worst_id": "/YouTube_test/0013/00245.png",
+    "pairs_lt_m0p1": 5
+   },
+   "6": {
+    "ring_rows": 16,
+    "mean": 24.5607,
+    "delta": -0.0118,
+    "worst": -0.5535,
+    "worst_id": "/YouTube_test/0003/00181.png",
+    "pairs_lt_m0p1": 22
+   },
+   "62": {
+    "ring_rows": 128,
+    "mean": 24.5726,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "/GOPRO_test_/GOPR0384_11_00/000017.png",
+    "pairs_lt_m0p1": 0
+   }
+  },
+  "sec": 100.9
+ },
+ "SNU_FILM_Hard": {
+  "n": 310,
+  "max_dy": 26.48,
+  "pairs_max_gt14": 27,
+  "pairs_max_gt30": 0,
+  "px_gt14_pct": 0.2454,
+  "px_gt30_pct": 0.0,
+  "mean_f32_ry30": 29.7313,
+  "by_ry": {
+   "0": {
+    "ring_rows": null,
+    "mean": 29.7313,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "/GOPRO_test_/GOPR0384_11_00/000017.png",
+    "pairs_lt_m0p1": 0
+   },
+   "30": {
+    "ring_rows": 64,
+    "mean": 29.7313,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "/GOPRO_test_/GOPR0384_11_00/000017.png",
+    "pairs_lt_m0p1": 0
+   },
+   "14": {
+    "ring_rows": 32,
+    "mean": 29.7267,
+    "delta": -0.0046,
+    "worst": -0.7748,
+    "worst_id": "/YouTube_test/0013/00141.png",
+    "pairs_lt_m0p1": 3
+   },
+   "16": {
+    "ring_rows": 36,
+    "mean": 29.7288,
+    "delta": -0.0025,
+    "worst": -0.6086,
+    "worst_id": "/YouTube_test/0013/00141.png",
+    "pairs_lt_m0p1": 2
+   },
+   "6": {
+    "ring_rows": 16,
+    "mean": 29.7166,
+    "delta": -0.0147,
+    "worst": -0.8923,
+    "worst_id": "/YouTube_test/0013/00203.png",
+    "pairs_lt_m0p1": 9
+   },
+   "62": {
+    "ring_rows": 128,
+    "mean": 29.7313,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "/GOPRO_test_/GOPR0384_11_00/000017.png",
+    "pairs_lt_m0p1": 0
+   }
+  },
+  "sec": 101.7
+ },
+ "Xiph_UHD": {
+  "n": 392,
+  "max_dy": 25.92,
+  "pairs_max_gt14": 13,
+  "pairs_max_gt30": 0,
+  "px_gt14_pct": 0.0166,
+  "px_gt30_pct": 0.0,
+  "mean_f32_ry30": 33.8829,
+  "by_ry": {
+   "0": {
+    "ring_rows": null,
+    "mean": 33.8829,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "BoxingPractice/002",
+    "pairs_lt_m0p1": 0
+   },
+   "30": {
+    "ring_rows": 64,
+    "mean": 33.8829,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "BoxingPractice/002",
+    "pairs_lt_m0p1": 0
+   },
+   "14": {
+    "ring_rows": 32,
+    "mean": 33.8829,
+    "delta": -0.0,
+    "worst": -0.063,
+    "worst_id": "RitualDance/056",
+    "pairs_lt_m0p1": 0
+   },
+   "16": {
+    "ring_rows": 36,
+    "mean": 33.8829,
+    "delta": -0.0,
+    "worst": -0.0138,
+    "worst_id": "RitualDance/058",
+    "pairs_lt_m0p1": 0
+   },
+   "6": {
+    "ring_rows": 16,
+    "mean": 33.8817,
+    "delta": -0.0012,
+    "worst": -0.2194,
+    "worst_id": "RitualDance/056",
+    "pairs_lt_m0p1": 5
+   },
+   "62": {
+    "ring_rows": 128,
+    "mean": 33.8829,
+    "delta": 0.0,
+    "worst": 0.0,
+    "worst_id": "BoxingPractice/002",
+    "pairs_lt_m0p1": 0
+   }
+  },
+  "sec": 210.5
+ }
+}
